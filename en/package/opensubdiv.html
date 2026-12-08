@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     opensubdiv
-                    <span class="package-version">3.5.0#3</span>
+                    <span class="package-version">3.8.0</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -157,13 +157,24 @@
             <div id="used-by-content" class="tab-content">
                 <h2 class="active-header">Used By</h2>
                 <div class="card-container">
+                    <a href="opensubdiv.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">opensubdiv</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                glew
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                     <a href="usd.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">usd</div>
                             <div class="dep-features">
                                 <div class="dep-features-title">Features</div>
                                 <div class="dep-features-preview">
-                                imaging, vulkan
+                                imaging
                                 </div>
                             </div>
                         </div>
@@ -207,11 +218,6 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">examples - <i class="feature-description">Build examples</i></div>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
                             <div class="feature-name">glew - <i class="feature-description">Enable GLEW wrapper library</i></div>
                         </div>
                         <div class="section-two">
@@ -224,22 +230,19 @@
                                 <div class="feature-dep-no-default"></div>
                             </div>
                             </a>
+                            <a href="/en/package/opensubdiv.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">opensubdiv</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
                         </div>
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">glfw - <i class="feature-description">Build components depending on GLFW</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/glfw3.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">glfw3</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
+                            <div class="feature-name">metal - <i class="feature-description">Enable Metal backend</i></div>
                         </div>
                     </div>
                     <div class="feature-card">
@@ -281,18 +284,7 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">ptex - <i class="feature-description">Enable Ptex support</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/ptex.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">ptex</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
+                            <div class="feature-name">patch-shader-source - <i class="feature-description">Enable patch shader source support</i></div>
                         </div>
                     </div>
                     <div class="feature-card">
@@ -316,16 +308,12 @@
                             <div class="feature-name">true-deriv-eval - <i class="feature-description">Enable true derivative evaluation for Gregory basis patches</i></div>
                         </div>
                     </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">tutorials - <i class="feature-description">Enable tutorials build</i></div>
-                        </div>
-                    </div>
                 </div>
             </div>
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">3.8.0#0</li>
                     <li class="badge badge-primary">3.5.0#3</li>
                     <li class="badge badge-primary">3.5.0#2</li>
                     <li class="badge badge-primary">3.5.0#1</li>
@@ -341,26 +329,26 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix-build-type.patch" target="_blank">fix-build-type.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix-dependencies.patch" target="_blank">fix-dependencies.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix-feature-cuda.patch" target="_blank">fix-feature-cuda.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix-notfind-header.patch" target="_blank">fix-notfind-header.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix-version-search.patch" target="_blank">fix-version-search.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/fix_compile-option.patch" target="_blank">fix_compile-option.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/f38a3f2298b8730130c7df10ce81138f78ce5cc7/ports/opensubdiv/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix-android-install.patch" target="_blank">fix-android-install.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix-build-type.patch" target="_blank">fix-build-type.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix-dependencies.patch" target="_blank">fix-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix-find-dependencies.patch" target="_blank">fix-find-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix-openmp-library.patch" target="_blank">fix-openmp-library.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/fix_compile-option.patch" target="_blank">fix_compile-option.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/43c519694f33ddb6c1cf0908e7d104d78ca35977/ports/opensubdiv/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> Apache-2.0</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2025-01-21</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-02</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
-            <div><pre class="support-arch">!(arm & android) & !uwp</pre></div>
+            <div><pre class="support-arch">!uwp</pre></div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Documentation</h2>
                 <div>

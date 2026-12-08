@@ -6,11 +6,11 @@
   "devDependencies": {
     "@types/jquery": "^3.5.1",
     "@types/node": "^16.4.13",
-    "http-server": "^14.1.1",
-    "mustache": "^4.2.0"
+    "mustache": "^4.2.0",
+    "serve": "^14.2.8"
   },
   "scripts": {
-    "start": "npx http-server -p 8080 -a localhost -c-1"
+    "start": "serve --listen tcp://localhost:8080 --no-port-switching"
   },
   "repository": {
     "type": "git",

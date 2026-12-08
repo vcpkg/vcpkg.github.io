@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     dpdk
-                    <span class="package-version">26.7</span>
+                    <span class="package-version">26.11</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -179,6 +179,22 @@
             <div id="features-content" class="tab-content">
                 <h2 class="active-header">Features</h2>
                 <div class="card-container">
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">bpf-elf - <i class="feature-description">Load BPF programs from ELF files</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/elfutils.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">elfutils</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
                     <div class="feature-card">
                         <div class="section-one">
                             <div class="feature-name">docs - <i class="feature-description">Build and install docs</i></div>
@@ -407,6 +423,7 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">26.11#0</li>
                     <li class="badge badge-primary">26.7#0</li>
                     <li class="badge badge-primary">26.3#6</li>
                     <li class="badge badge-primary">26.3#5</li>
@@ -433,22 +450,24 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0001-enable-either-static-or-shared-build.patch" target="_blank">0001-enable-either-static-or-shared-build.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0002-fix-dependencies.patch" target="_blank">0002-fix-dependencies.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0003-remove-examples-src-from-datadir.patch" target="_blank">0003-remove-examples-src-from-datadir.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0004-stop-building-apps.patch" target="_blank">0004-stop-building-apps.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0005-no-absolute-driver-path.patch" target="_blank">0005-no-absolute-driver-path.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/0006-rename-sched.h.patch" target="_blank">0006-rename-sched.h.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/7cc5ff8668babd02224d51af40d32f5e0b07868c/ports/dpdk/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0001-enable-either-static-or-shared-build.patch" target="_blank">0001-enable-either-static-or-shared-build.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0002-fix-dependencies.patch" target="_blank">0002-fix-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0003-remove-examples-src-from-datadir.patch" target="_blank">0003-remove-examples-src-from-datadir.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0004-stop-building-apps.patch" target="_blank">0004-stop-building-apps.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0005-no-absolute-driver-path.patch" target="_blank">0005-no-absolute-driver-path.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0006-rename-sched.h.patch" target="_blank">0006-rename-sched.h.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/0007-control-bpf-elf.patch" target="_blank">0007-control-bpf-elf.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/usage-pkgconfig" target="_blank">usage-pkgconfig</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/cb75fa0f4727259547a0f1d03c79c978ad33f754/ports/dpdk/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> BSD-3-Clause</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-11-12</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> BSD-3-Clause AND MIT AND BSD-2-Clause AND ISC</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-02</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>

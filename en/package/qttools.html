@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     qttools
-                    <span class="package-version">6.11.3</span>
+                    <span class="package-version">6.12.0</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -390,6 +390,17 @@
                             </div>
                         </div>
                     </a>
+                    <a href="kstatusnotifieritem.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">kstatusnotifieritem</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                translations
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                     <a href="ktextwidgets.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">ktextwidgets</div>
@@ -439,22 +450,6 @@
                             <div class="dep-name">qt</div>
                         </div>
                     </a>
-                    <a href="qtcharts.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">qtcharts</div>
-                            <div class="dep-features">
-                                <div class="dep-features-title">Features</div>
-                                <div class="dep-features-preview">
-                                designer
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="qtdeviceutilities.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">qtdeviceutilities</div>
-                        </div>
-                    </a>
                     <a href="qtinterfaceframework.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">qtinterfaceframework</div>
@@ -471,7 +466,7 @@
                             <div class="dep-features">
                                 <div class="dep-features-title">Features</div>
                                 <div class="dep-features-preview">
-                                assistant, linguist
+                                assistant, linguist, qdoc
                                 </div>
                             </div>
                         </div>
@@ -487,7 +482,7 @@
                             <div class="dep-features">
                                 <div class="dep-features-title">Features</div>
                                 <div class="dep-features-preview">
-                                pdf
+                                webengine
                                 </div>
                             </div>
                         </div>
@@ -581,7 +576,7 @@
                             <a href="/en/package/qttools.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">qttools</div>
-                                <div class="feature-dep-feature">features: [designer]</div>
+                                <div class="feature-dep-feature">features: [designer, qml]</div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
@@ -618,6 +613,14 @@
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
                             </a>
+                            <a href="/en/package/qttools.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">qttools</div>
+                                <div class="feature-dep-feature">features: [qml]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
                         </div>
                     </div>
                     <div class="feature-card">
@@ -629,7 +632,7 @@
                             <a href="/en/package/qtbase.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">qtbase</div>
-                                <div class="feature-dep-feature">features: [gui, widgets]</div>
+                                <div class="feature-dep-feature">features: [gui, png, thread, widgets]</div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
@@ -649,6 +652,7 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">6.12.0#0</li>
                     <li class="badge badge-primary">6.11.3#0</li>
                     <li class="badge badge-primary">6.11.2#0</li>
                     <li class="badge badge-primary">6.11.1#1</li>
@@ -708,12 +712,12 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/devendor-litehtml.patch" target="_blank">devendor-litehtml.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/fix-qlitehtml.patch" target="_blank">fix-qlitehtml.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/port.data.cmake" target="_blank">port.data.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/vcpkg.json" target="_blank">vcpkg.json</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef557036aac00ec6ef36c95147beb38319a03145/ports/qttools/windeployqt.debug.bat" target="_blank">windeployqt.debug.bat</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/devendor-litehtml.patch" target="_blank">devendor-litehtml.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/fix-qlitehtml.patch" target="_blank">fix-qlitehtml.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/port.data.cmake" target="_blank">port.data.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/9fa95bf687fa6ae7f2da0673a8067e5fc1515c27/ports/qttools/windeployqt.debug.bat" target="_blank">windeployqt.debug.bat</a></li>
                   </ul>
             </div>
         </div>
@@ -721,7 +725,7 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-11-01</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-11-26</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
