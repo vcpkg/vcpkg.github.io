@@ -21,10 +21,13 @@ On Windows, the equivalent PowerShell scripts use the `-VcpkgRoot` parameter:
 ```
 
 ## Start website
-Run:
+With Node.js installed, run `npm ci` and `npm start` from the repository root,
+then open `http://localhost:8080`.
+
+To run the preview in Docker instead:
 ```
 docker run -it --mount type=bind,source=.,target=/dst "vcpkg-io" /bin/sh -c "cd /dst; npm ci"
-docker run -p 8080:8080 -it --rm --mount type=bind,src=.,target=/dst vcpkg-io /bin/sh -c "cd /dst; npm start"
+docker run -p 127.0.0.1:8080:8080 -it --rm --mount type=bind,src=.,target=/dst vcpkg-io /bin/sh -c "cd /dst; npx --no-install serve --listen tcp://0.0.0.0:8080 --no-port-switching"
 ```
 
 ## Contributor Guidelines
