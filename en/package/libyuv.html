@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     libyuv
-                    <span class="package-version">1916</span>
+                    <span class="package-version">1989</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -136,14 +136,6 @@
             <div id="dependencies-content" class="tab-content active">
                 <h2 class="active-header">Dependencies</h2>
                 <div class="card-container">
-                    <a href="libjpeg-turbo.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">libjpeg-turbo<i class="dep-version-min"></i></div>
-                            <div class="dep-no-default-feat"></div>
-                            <div class="dep-platform"></div>
-                            <div class="dep-host"></div>
-                        </div>
-                    </a>
                     <a href="vcpkg-cmake.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">vcpkg-cmake<i class="dep-version-min"></i></div>
@@ -200,6 +192,22 @@
                 <div class="card-container">
                     <div class="feature-card">
                         <div class="section-one">
+                            <div class="feature-name">jpeg - <i class="feature-description">Enable MJPEG decoding and conversion support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/libjpeg-turbo.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libjpeg-turbo</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
                             <div class="feature-name">tools - <i class="feature-description">build command line tool</i></div>
                         </div>
                     </div>
@@ -208,6 +216,7 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">1989#0</li>
                     <li class="badge badge-primary">1916#0</li>
                     <li class="badge badge-primary">1896#1</li>
                     <li class="badge badge-primary">1895#1</li>
@@ -225,11 +234,12 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef0822d77f766f28270f435831c987c058f2dd86/ports/libyuv/cmake.diff" target="_blank">cmake.diff</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef0822d77f766f28270f435831c987c058f2dd86/ports/libyuv/libyuv-config.cmake" target="_blank">libyuv-config.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef0822d77f766f28270f435831c987c058f2dd86/ports/libyuv/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef0822d77f766f28270f435831c987c058f2dd86/ports/libyuv/usage" target="_blank">usage</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/ef0822d77f766f28270f435831c987c058f2dd86/ports/libyuv/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/cmake.patch" target="_blank">cmake.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/fix-android-sme.patch" target="_blank">fix-android-sme.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/libyuv-config.cmake.in" target="_blank">libyuv-config.cmake.in</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/usage" target="_blank">usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/d9cb252b8055a355445b666ea93ead8bfffe3b65/ports/libyuv/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -237,7 +247,7 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2025-09-03</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-03</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>

@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     usd
-                    <span class="package-version">26.8#2</span>
+                    <span class="package-version">26.11.1</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -173,7 +173,17 @@
             <div id="used-by-content" class="tab-content">
                 <h2 class="active-header">Used By</h2>
                 <div class="card-container">
-                    <div class="dependency-card">Not used by any other package</div>
+                    <a href="usd.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">usd</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                vulkan
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                 </div>
             </div>
             <div id="features-content" class="tab-content">
@@ -196,7 +206,7 @@
                             <a href="/en/package/opensubdiv.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">opensubdiv</div>
-                                <div class="feature-dep-feature">features: [[object Object]]</div>
+                                <div class="feature-dep-feature">features: [patch-shader-source]</div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
@@ -241,20 +251,12 @@
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/opengl.html">
+                            <a href="/en/package/libx11.html">
                             <div class="feature-dep-card">
-                                <div class="feature-dep-name">opengl</div>
+                                <div class="feature-dep-name">libx11</div>
                                 <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-platform">platform: linux</div>
                                 <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                            <a href="/en/package/opensubdiv.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">opensubdiv</div>
-                                <div class="feature-dep-feature">features: [opengl]</div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
                             </a>
                             <a href="/en/package/shaderc.html">
@@ -265,11 +267,27 @@
                                 <div class="feature-dep-no-default"></div>
                             </div>
                             </a>
+                            <a href="/en/package/usd.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">usd</div>
+                                <div class="feature-dep-feature">features: [imaging]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
                             <a href="/en/package/vulkan.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">vulkan</div>
                                 <div class="feature-dep-feature"></div>
                                 <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/vulkan-loader.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">vulkan-loader</div>
+                                <div class="feature-dep-feature">features: [xlib]</div>
+                                <div class="feature-dep-platform">platform: linux</div>
                                 <div class="feature-dep-no-default"></div>
                             </div>
                             </a>
@@ -296,6 +314,8 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">26.11.1#0</li>
+                    <li class="badge badge-primary">26.8#3</li>
                     <li class="badge badge-primary">26.8#2</li>
                     <li class="badge badge-primary">26.8#1</li>
                     <li class="badge badge-primary">26.8#0</li>
@@ -333,15 +353,15 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/003-fix-dep.patch" target="_blank">003-fix-dep.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/004-fix_cmake_package.patch" target="_blank">004-fix_cmake_package.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/007-fix_cmake_hgi_interop.patch" target="_blank">007-fix_cmake_hgi_interop.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/008-fix_clang8_compiler_error.patch" target="_blank">008-fix_clang8_compiler_error.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/009-vcpkg_install_folder_conventions.patch" target="_blank">009-vcpkg_install_folder_conventions.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/010-cmake_export_plugin_as_modules.patch" target="_blank">010-cmake_export_plugin_as_modules.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/usage" target="_blank">usage</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/50433c3aa021435d8d83d1ce74fa61d2448e11d2/ports/usd/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/003-fix-dep.patch" target="_blank">003-fix-dep.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/004-fix_cmake_package.patch" target="_blank">004-fix_cmake_package.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/007-fix_cmake_hgi_interop.patch" target="_blank">007-fix_cmake_hgi_interop.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/008-fix_clang8_compiler_error.patch" target="_blank">008-fix_clang8_compiler_error.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/009-vcpkg_install_folder_conventions.patch" target="_blank">009-vcpkg_install_folder_conventions.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/010-cmake_export_plugin_as_modules.patch" target="_blank">010-cmake_export_plugin_as_modules.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/usage" target="_blank">usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/00425dbd699a5dd3c1527ea10efe0e0b4ce6128e/ports/usd/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -349,7 +369,7 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-09-15</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-03</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>

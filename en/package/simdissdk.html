@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" class="js">
 <head>
-  <title>vcpkg package - opencv2</title>
+  <title>vcpkg package - simdissdk</title>
   <meta name="description" content="Explore vcpkg libraries to install">
   <meta name="keywords"
     content="vcpkg, packages, libraries, C, C++, cpp, Microsoft, library, package manager, library manager">
@@ -106,12 +106,12 @@
         <div class="package-name-header">
             <div class="name-version-container">
                 <h1 class="package-name">
-                    opencv2
-                    <span class="package-version">2.4.13.7#25</span>
+                    simdissdk
+                    <span class="package-version">1.25.0</span>
                 </h1>
             </div>
             <div class="package-description">
-                Open Source Computer Vision Library
+                simdissdk - The SIMDIS Software Development Kit (SDK) is an open source C++ framework providing functionality to create 3D scenes consisting of objects, whose position and state change with time, that are placed relative to a geographic map.
             </div>
         </div>
     <div class="flex-wrapper">
@@ -152,20 +152,22 @@
                             <div class="dep-host">host: <img class="dep-card-logo" src="/assets/package-pages/check-solid.svg" alt="check-mark"></div>
                         </div>
                     </a>
-                    <a href="zlib.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">zlib<i class="dep-version-min"></i></div>
-                            <div class="dep-no-default-feat"></div>
-                            <div class="dep-platform"></div>
-                            <div class="dep-host"></div>
-                        </div>
-                    </a>
                 </div>
             </div>
             <div id="used-by-content" class="tab-content">
                 <h2 class="active-header">Used By</h2>
                 <div class="card-container">
-                    <div class="dependency-card">Not used by any other package</div>
+                    <a href="simdissdk.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">simdissdk</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                simqt, simutil, simvis
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                 </div>
             </div>
             <div id="features-content" class="tab-content">
@@ -173,13 +175,13 @@
                 <div class="card-container">
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">dc1394 - <i class="feature-description">Dc1394 support for opencv</i></div>
+                            <div class="feature-name">entt - <i class="feature-description">Enable EnTT support in simData for optimized performance</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/libdc1394.html">
+                            <a href="/en/package/entt.html">
                             <div class="feature-dep-card">
-                                <div class="feature-dep-name">libdc1394</div>
+                                <div class="feature-dep-name">entt</div>
                                 <div class="feature-dep-feature"></div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default"></div>
@@ -189,13 +191,13 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">eigen - <i class="feature-description">Eigen support for opencv</i></div>
+                            <div class="feature-name">osgqopengl - <i class="feature-description">Enable osgQOpenGL integration</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/eigen3.html">
+                            <a href="/en/package/osgqopengl.html">
                             <div class="feature-dep-card">
-                                <div class="feature-dep-name">eigen3</div>
+                                <div class="feature-dep-name">osgqopengl</div>
                                 <div class="feature-dep-feature"></div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default"></div>
@@ -205,68 +207,12 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">jasper - <i class="feature-description">JPEG 2000 support for opencv</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/jasper.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">jasper</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
+                            <div class="feature-name">simdata - <i class="feature-description">Build simData library</i></div>
                         </div>
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">jpeg - <i class="feature-description">JPEG support for opencv</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/libjpeg-turbo.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">libjpeg-turbo</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">msmf - <i class="feature-description">Microsoft Media Foundation support for opencv</i></div>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">openexr - <i class="feature-description">OpenEXR support for opencv</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/imath.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">imath</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                            <a href="/en/package/openexr.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">openexr</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">opengl - <i class="feature-description">opengl support for opencv</i></div>
+                            <div class="feature-name">simqt - <i class="feature-description">Build simQt library</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
@@ -278,17 +224,89 @@
                                 <div class="feature-dep-no-default"></div>
                             </div>
                             </a>
+                            <a href="/en/package/osg.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">osg</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/qtbase.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">qtbase</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/simdissdk.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">simdissdk</div>
+                                <div class="feature-dep-feature">features: [osgqopengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
                         </div>
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">png - <i class="feature-description">PNG support for opencv</i></div>
+                            <div class="feature-name">simutil - <i class="feature-description">Build simUtil library</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/libpng.html">
+                            <a href="/en/package/simdissdk.html">
                             <div class="feature-dep-card">
-                                <div class="feature-dep-name">libpng</div>
+                                <div class="feature-dep-name">simdissdk</div>
+                                <div class="feature-dep-feature">features: [simvis]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">simvis - <i class="feature-description">Build simVis library</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/entt.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">entt</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/osgearth.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">osgearth</div>
+                                <div class="feature-dep-feature">features: [controls]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/simdissdk.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">simdissdk</div>
+                                <div class="feature-dep-feature">features: [simdata]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">wbp - <i class="feature-description">Build .wbp OSG plugin around osgEarth .webp plugin</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/osgearth.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">osgearth</div>
                                 <div class="feature-dep-feature"></div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default"></div>
@@ -296,106 +314,36 @@
                             </a>
                         </div>
                     </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">qt - <i class="feature-description">Qt GUI support for opencv</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/qt5-base.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">qt5-base</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default">default features: disabled</div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">tiff - <i class="feature-description">TIFF support for opencv</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/tiff.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">tiff</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default">default features: disabled</div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">world - <i class="feature-description">Compile to a single package support for opencv</i></div>
-                        </div>
-                    </div>
                 </div>
             </div>
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
-                    <li class="badge badge-primary">2.4.13.7#25</li>
-                    <li class="badge badge-primary">2.4.13.7#24</li>
-                    <li class="badge badge-primary">2.4.13.7#23</li>
-                    <li class="badge badge-primary">2.4.13.7#22</li>
-                    <li class="badge badge-primary">2.4.13.7#21</li>
-                    <li class="badge badge-primary">2.4.13.7#20</li>
-                    <li class="badge badge-primary">2.4.13.7#19</li>
-                    <li class="badge badge-primary">2.4.13.7#18</li>
-                    <li class="badge badge-primary">2.4.13.7#17</li>
-                    <li class="badge badge-primary">2.4.13.7#16</li>
-                    <li class="badge badge-primary">2.4.13.7#15</li>
-                    <li class="badge badge-primary">2.4.13.7#14</li>
-                    <li class="badge badge-primary">2.4.13.7#13</li>
-                    <li class="badge badge-primary">2.4.13.7#12</li>
-                    <li class="badge badge-primary">2.4.13.7#11</li>
-                    <li class="badge badge-primary">2.4.13.7#10</li>
-                    <li class="badge badge-primary">2.4.13.7#9</li>
-                    <li class="badge badge-primary">2.4.13.7#8</li>
-                    <li class="badge badge-primary">2.4.13.7#7</li>
-                    <li class="badge badge-primary">2.4.13.7#6</li>
-                    <li class="badge badge-primary">2.4.13.7#5</li>
-                    <li class="badge badge-primary">2.4.13.7#4</li>
-                    <li class="badge badge-primary">2.4.13.7#3</li>
-                    <li class="badge badge-primary">2.4.13.7#2</li>
-                    <li class="badge badge-primary">2.4.13.7-2#0</li>
-                    <li class="badge badge-primary">2.4.13.7-1#0</li>
-                    <li class="badge badge-primary">2.4.13.7#0</li>
+                    <li class="badge badge-primary">1.25.0#0</li>
                 </ul>
             </div>
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0001-install-options.patch" target="_blank">0001-install-options.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0002-fix-paths-containing-symbols.patch" target="_blank">0002-fix-paths-containing-symbols.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0003-force-package-requirements.patch" target="_blank">0003-force-package-requirements.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0004-enable-pkgconf.patch" target="_blank">0004-enable-pkgconf.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0005-fix-config.patch" target="_blank">0005-fix-config.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0006-fix-jasper.patch" target="_blank">0006-fix-jasper.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0007-fix-openexr.patch" target="_blank">0007-fix-openexr.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0008-missing-include.patch" target="_blank">0008-missing-include.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0009-pkgconfig-suffix.patch" target="_blank">0009-pkgconfig-suffix.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0010-fix-cmake4.patch" target="_blank">0010-fix-cmake4.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/0011-msvc-compile-fix.patch" target="_blank">0011-msvc-compile-fix.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/usage.in" target="_blank">usage.in</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/5ed70064390f11112c34b91a6382bba0fdc1706d/ports/opencv2/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/osgearth-find-private-dependencies.patch" target="_blank">osgearth-find-private-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/simdata-configure-entt-abi.patch" target="_blank">simdata-configure-entt-abi.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/usage" target="_blank">usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/wbp-link-opengl.patch" target="_blank">wbp-link-opengl.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/38d6193324592a1997ec7be938efdb8093f8560a/ports/simdissdk/windows-math-constants.patch" target="_blank">windows-math-constants.patch</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> BSD-3-Clause</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2025-09-10</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-02</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
-            <div><pre class="support-arch">!uwp & !(arm & windows) & !android</pre></div>
+            <div><pre class="support-arch">!(arm | x86 | wasm32 | android | xbox)</pre></div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Documentation</h2>
                 <div>
@@ -407,15 +355,15 @@
                 <h2 class="sidebar-header">Homepage</h2>
                 <div>
                     <img class="sidebar-logo" src="/assets/package-pages/house-solid.svg" alt="Homepage:">
-                    <a href="https://github.com/opencv/opencv">https://github.com/opencv/opencv</a>
+                    <a href="https://github.com/USNavalResearchLaboratory/simdissdk">https://github.com/USNavalResearchLaboratory/simdissdk</a>
                 </div>
             </div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Install</h2>
                 <div class="sidebar-description">In classic mode, run the following vcpkg command:</div>
-                <pre> vcpkg install opencv2</pre>
+                <pre> vcpkg install simdissdk</pre>
                 <div class="sidebar-description">In manifest mode, run the following vcpkg command in your project directory:</div>
-                <pre> vcpkg add port opencv2</pre>
+                <pre> vcpkg add port simdissdk</pre>
             </div>
         </div>
     </div>

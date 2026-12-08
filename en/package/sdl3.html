@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     sdl3
-                    <span class="package-version">3.4.20</span>
+                    <span class="package-version">3.4.22</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -184,15 +184,31 @@
                             </div>
                         </div>
                     </a>
+                    <a href="sdl-painter.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">sdl-painter</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                vulkan
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                     <a href="sdl3.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">sdl3</div>
                             <div class="dep-features">
                                 <div class="dep-features-title">Features</div>
                                 <div class="dep-features-preview">
-                                ibus
+                                ibus, wayland-libdecor, x11-libthai, x11-xscrnsaver
                                 </div>
                             </div>
+                        </div>
+                    </a>
+                    <a href="sdl3-gfx.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">sdl3-gfx</div>
                         </div>
                     </a>
                     <a href="sdl3-image.html" class="dependency-card">
@@ -296,6 +312,54 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
+                            <div class="feature-name">jack - <i class="feature-description">Build with JACK audio support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/jack2.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">jack2</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">kmsdrm - <i class="feature-description">Build with KMS&#x2F;DRM video support (requires system libdrm and GBM development packages)</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/egl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">egl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">liburing - <i class="feature-description">Build with io_uring asynchronous I&#x2F;O support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/liburing.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">liburing</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
                             <div class="feature-name">libusb - <i class="feature-description">Use libusb for joystick support</i></div>
                         </div>
                         <div class="section-two">
@@ -317,6 +381,48 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
+                            <div class="feature-name">pipewire - <i class="feature-description">Build with PipeWire audio and camera support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/pipewire.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">pipewire</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">pulseaudio - <i class="feature-description">Build with PulseAudio support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/pulseaudio.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">pulseaudio</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">sndio - <i class="feature-description">Build with sndio audio support (requires system sndio development packages)</i></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">udev - <i class="feature-description">Build with udev device discovery (requires system libudev development packages)</i></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
                             <div class="feature-name">vulkan - <i class="feature-description">Vulkan functionality for SDL</i></div>
                         </div>
                     </div>
@@ -324,10 +430,160 @@
                         <div class="section-one">
                             <div class="feature-name">wayland - <i class="feature-description">Build with Wayland support</i></div>
                         </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/egl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">egl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxkbcommon.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxkbcommon</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/wayland.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">wayland</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">wayland-libdecor - <i class="feature-description">Support Wayland window decorations through system libdecor</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/sdl3.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">sdl3</div>
+                                <div class="feature-dep-feature">features: [wayland]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
                             <div class="feature-name">x11 - <i class="feature-description">Build with X11 support</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/fribidi.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">fribidi</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libx11.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libx11</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxext.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxext</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxfixes.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxfixes</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxi.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxi</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxrandr.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxrandr</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxrender.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxrender</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxtst.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxtst</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">x11-libthai - <i class="feature-description">Support Thai text rendering in X11 message boxes through system libthai</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/sdl3.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">sdl3</div>
+                                <div class="feature-dep-feature">features: [x11]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">x11-xscrnsaver - <i class="feature-description">Support X11 screensaver inhibition through the XScreenSaver extension</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/libxscrnsaver.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxscrnsaver</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/sdl3.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">sdl3</div>
+                                <div class="feature-dep-feature">features: [x11]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -335,6 +591,8 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">3.4.22#0</li>
+                    <li class="badge badge-primary">3.4.20#1</li>
                     <li class="badge badge-primary">3.4.20#0</li>
                     <li class="badge badge-primary">3.4.18#0</li>
                     <li class="badge badge-primary">3.4.16#1</li>
@@ -376,10 +634,14 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/eef0ef7bf4b2c0ddbf7be1a776f1bede94dfc861/ports/sdl3/fix-freebsd.patch" target="_blank">fix-freebsd.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/eef0ef7bf4b2c0ddbf7be1a776f1bede94dfc861/ports/sdl3/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/eef0ef7bf4b2c0ddbf7be1a776f1bede94dfc861/ports/sdl3/usage" target="_blank">usage</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/eef0ef7bf4b2c0ddbf7be1a776f1bede94dfc861/ports/sdl3/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/fix-freebsd.patch" target="_blank">fix-freebsd.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/liburing-static.patch" target="_blank">liburing-static.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/libusb-pkgconfig.patch" target="_blank">libusb-pkgconfig.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/require-dependencies.patch" target="_blank">require-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/runtime-loaded-dependencies.patch" target="_blank">runtime-loaded-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/usage" target="_blank">usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/b16320d6606c9262dfa04b051be7fa16ebefd4ec/ports/sdl3/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -387,7 +649,7 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> Zlib AND MIT AND Apache-2.0 AND BSD-3-Clause</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-11-04</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-01</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
