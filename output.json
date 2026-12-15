@@ -1,6 +1,6 @@
 {
-  "Baseline": "a06f181f28277b10436c3d239af078d6d0c1bc32",
-  "Size": 2928,
+  "Baseline": "82e620c7898a6489aa4e3dfa961f662e861f9114",
+  "Size": 2941,
   "Source": [
     {
       "Name": "3fd",
@@ -77,7 +77,7 @@
     },
     {
       "Name": "ableton-link",
-      "Version": "3.1.5",
+      "Version": "4.1.1",
       "Description": "Ableton Link, a technology that synchronizes musical beat, tempo, and phase across multiple applications running on one or more devices.",
       "homepage": "https://www.ableton.com/en/link/",
       "Documentation": "http://ableton.github.io/link/",
@@ -94,6 +94,24 @@
         }
       ],
       "Features": {
+        "audiohut": {
+          "description": "Build LinkAudioHut command line tool",
+          "supports": "!android & !openbsd",
+          "dependencies": [
+            {
+              "name": "alsa",
+              "platform": "linux"
+            },
+            {
+              "name": "asiosdk",
+              "platform": "windows"
+            },
+            {
+              "name": "portaudio",
+              "platform": "linux | freebsd"
+            }
+          ]
+        },
         "coretest": {
           "description": "Build LinkCoreTest suite",
           "supports": "!uwp",
@@ -110,11 +128,11 @@
         },
         "hut": {
           "description": "Build LinkHut command line tool",
-          "supports": "!android",
+          "supports": "!android & !openbsd",
           "dependencies": [
             {
               "name": "alsa",
-              "platform": "linux | android | freebsd | openbsd"
+              "platform": "linux"
             },
             {
               "name": "asiosdk",
@@ -122,7 +140,7 @@
             },
             {
               "name": "portaudio",
-              "platform": "linux | android | freebsd | openbsd"
+              "platform": "linux | freebsd"
             }
           ]
         },
@@ -131,13 +149,12 @@
           "supports": "!uwp"
         }
       },
-      "LastModified": "2026-01-25",
-      "LastCommit": "22c598b9bff9f297217e13e2c1e9d76674b79031"
+      "LastModified": "2026-12-09",
+      "LastCommit": "cdf9806d2285c3a1894247ee2f53172f75f315e8"
     },
     {
       "Name": "abseil",
-      "Version": "20260107.1",
-      "Port-Version": 4,
+      "Version": "20260817.0",
       "Description": [
         "Abseil is an open-source collection of C++ library code designed to augment the C++ standard library. The Abseil library code is collected from Google's own C++ code base, has been extensively tested and used in production, and is the same code we depend on in our daily coding lives.",
         "In some cases, Abseil provides pieces missing from the C++ standard; in others, Abseil provides alternatives to the standard for special needs we've found through usage in the Google code base. We denote those cases clearly within the library code we provide you.",
@@ -155,8 +172,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-04",
-      "LastCommit": "486a3d0c50d99d9a58d1bbe479a846f62d831c6f",
+      "LastModified": "2026-12-14",
+      "LastCommit": "67c4de7a270c8dc05a229895c7d04b7e7838ec9f",
       "Features": []
     },
     {
@@ -493,7 +510,7 @@
     },
     {
       "Name": "aeron",
-      "Version": "1.54.3",
+      "Version": "1.54.4",
       "Description": "Efficient reliable UDP unicast, UDP multicast, and IPC message transport",
       "homepage": "https://github.com/aeron-io/aeron",
       "License": "Apache-2.0",
@@ -518,8 +535,8 @@
           "supports": "!((x86 | arm64) & windows) & !android & !uwp & !xbox"
         }
       },
-      "LastModified": "2026-12-07",
-      "LastCommit": "a23bce82ef3af96aaf6c936a79c52f4072c0444a"
+      "LastModified": "2026-12-10",
+      "LastCommit": "71787d8c48339be9f53ea2154f6d9bdd4a4a2058"
     },
     {
       "Name": "air-ctl",
@@ -622,7 +639,7 @@
     },
     {
       "Name": "alembic",
-      "Version": "1.8.12",
+      "Version": "1.8.13",
       "Description": "Alembic is an open framework for storing and sharing scene data that includes a C++ library, a file format, and client plugins and applications.",
       "homepage": "https://www.alembic.io",
       "Supports": "!(windows & x86) & !uwp",
@@ -645,8 +662,8 @@
           ]
         }
       },
-      "LastModified": "2026-07-05",
-      "LastCommit": "bca33b7005cefbc0d97261854ce8c96742eb62da"
+      "LastModified": "2026-12-14",
+      "LastCommit": "206a79be15659dabfdd95b81653af94b035d3f22"
     },
     {
       "Name": "alibabacloud-oss-cpp-sdk-v2",
@@ -1224,8 +1241,8 @@
     },
     {
       "Name": "anyxx",
-      "Version": "0.7.0",
-      "Description": "any++ / Any++ : How to trait any virtual, static or variant?",
+      "Version": "0.8.4",
+      "Description": "Any++: C++ external polymorphism",
       "homepage": "https://github.com/bitfactory-software/anyxx",
       "License": "MIT",
       "Dependencies": [
@@ -1238,8 +1255,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-07-26",
-      "LastCommit": "3eda1bec1fab8132d56f80a0c8ea842d6d91c2f4",
+      "LastModified": "2026-12-09",
+      "LastCommit": "8d42d865f07c24ce1bede4390e6b023fb5119799",
       "Features": []
     },
     {
@@ -3391,7 +3408,7 @@
     },
     {
       "Name": "aws-c-auth",
-      "Version": "1.1.0",
+      "Version": "1.2.0",
       "Description": "C99 library implementation of AWS client-side authentication: standard credentials providers and signing.",
       "homepage": "https://github.com/awslabs/aws-c-auth",
       "License": "Apache-2.0",
@@ -3416,8 +3433,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-18",
-      "LastCommit": "89a660901f825a580245cb5f3c88f449a0dde788",
+      "LastModified": "2026-12-11",
+      "LastCommit": "51bb72439d0042f7e05beed2763a3e270cf5aa6c",
       "Features": []
     },
     {
@@ -3512,7 +3529,7 @@
     },
     {
       "Name": "aws-c-http",
-      "Version": "1.3.1",
+      "Version": "1.3.2",
       "Description": "C99 implementation of the HTTP/1.1 and HTTP/2 specifications",
       "homepage": "https://github.com/awslabs/aws-c-http",
       "License": "Apache-2.0",
@@ -3533,8 +3550,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-23",
-      "LastCommit": "40f8a6108b71cda06df0a603930da98257ffb493",
+      "LastModified": "2026-12-11",
+      "LastCommit": "5ce88102515dfe8ad77f53eb6fa9e37afaf42fe4",
       "Features": []
     },
     {
@@ -6382,14 +6399,16 @@
     },
     {
       "Name": "behaviortree-cpp",
-      "Version": "4.11.1",
+      "Version": "4.11.2",
       "Description": "Behavior Trees Library in C++.",
       "homepage": "https://www.behaviortree.dev",
       "License": null,
       "Supports": "!uwp",
       "Dependencies": [
         "flatbuffers",
+        "magic-enum",
         "minitrace",
+        "nlohmann-json",
         "tinyxml2",
         {
           "name": "vcpkg-cmake",
@@ -6414,8 +6433,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-13",
-      "LastCommit": "fdaacdfe6b2af256f7702f59cc8f5afa827e205f"
+      "LastModified": "2026-12-14",
+      "LastCommit": "86f251beefa26df755a30eccd050639662b9db88"
     },
     {
       "Name": "benchmark",
@@ -7005,11 +7024,11 @@
     },
     {
       "Name": "blitz",
-      "Version": "2020-03-25",
-      "Port-Version": 7,
+      "Version": "2024-04-01",
       "Description": "Blitz++ is a C++ template class library that provides high-performance multidimensional array containers for scientific computing.",
       "homepage": "https://github.com/blitzpp/blitz",
-      "Supports": "!(arm | arm64 | uwp)",
+      "License": "Artistic-2.0 OR BSD-3-Clause OR LGPL-3.0-or-later",
+      "Supports": "!(arm | arm64 | uwp | android)",
       "Dependencies": [
         {
           "name": "vcpkg-cmake",
@@ -7020,8 +7039,8 @@
           "host": true
         }
       ],
-      "LastModified": "2024-06-19",
-      "LastCommit": "6db51d86a9c2796581d74c9a7eb46e52ee8cb7eb",
+      "LastModified": "2026-12-11",
+      "LastCommit": "36aa8379e1e96109233eab8bf22024ca5588cfba",
       "Features": []
     },
     {
@@ -7071,7 +7090,7 @@
     },
     {
       "Name": "blosc2",
-      "Version": "3.9.0",
+      "Version": "3.9.1",
       "Description": "A fast, compressed, persistent binary data store library for C.",
       "homepage": "https://github.com/Blosc/c-blosc2",
       "License": "BSD-3-Clause AND MIT AND BSD-2-Clause",
@@ -7105,8 +7124,8 @@
           ]
         }
       },
-      "LastModified": "2026-12-01",
-      "LastCommit": "11bfbc66fc5fe53d5ce651a6dfaa8554d77d2f75"
+      "LastModified": "2026-12-09",
+      "LastCommit": "de4539ca8ae7e5b9fcc6dcd3009c14d392a0e7e3"
     },
     {
       "Name": "blpapi",
@@ -8820,6 +8839,7 @@
     {
       "Name": "boost-cmake",
       "Version": "1.92.0",
+      "Port-Version": 1,
       "Description": "Boost cmake module",
       "homepage": "https://github.com/boostorg/cmake",
       "License": "BSL-1.0",
@@ -8833,8 +8853,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-08-21",
-      "LastCommit": "3271bb68b524141d3ce83ad24ada663f56171092",
+      "LastModified": "2026-12-14",
+      "LastCommit": "cdcb3ef2e03b85fa30b49b3a788b01692f4bdf9d",
       "Features": []
     },
     {
@@ -14564,6 +14584,7 @@
     {
       "Name": "boost-redis",
       "Version": "1.92.0",
+      "Port-Version": 1,
       "Description": "Boost redis module",
       "homepage": "https://www.boost.org/library/latest/redis/",
       "Documentation": "https://www.boost.org/libs/redis",
@@ -14571,6 +14592,9 @@
       "Dependencies": [
         {
           "name": "boost-asio",
+          "features": [
+            "ssl"
+          ],
           "version>=": "1.92.0"
         },
         {
@@ -14606,8 +14630,8 @@
           "version>=": "1.92.0"
         }
       ],
-      "LastModified": "2026-08-21",
-      "LastCommit": "3271bb68b524141d3ce83ad24ada663f56171092",
+      "LastModified": "2026-12-12",
+      "LastCommit": "db20020a4860fff83f4345c0f67f24eba553b7d7",
       "Features": []
     },
     {
@@ -17080,9 +17104,10 @@
     {
       "Name": "brpc",
       "Version": "1.18.0",
+      "Port-Version": 1,
       "Description": "Industrial-grade RPC framework used throughout Baidu, with 1,000,000+ instances and thousands kinds of services, called \"baidu-rpc\" inside Baidu.",
       "homepage": "https://github.com/apache/brpc",
-      "License": "Apache-2.0",
+      "License": "Apache-2.0 AND BSD-3-Clause AND BSD-4-Clause AND HPND AND ICU AND MIT",
       "Supports": "!android & !windows",
       "Dependencies": [
         "gflags",
@@ -17109,8 +17134,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-10-22",
-      "LastCommit": "de775bafcf7b36f438d78bc4e9aaae295d8568fa",
+      "LastModified": "2026-12-11",
+      "LastCommit": "22b162da8acb1595bf4caba130314d5ef276f79f",
       "Features": []
     },
     {
@@ -17216,7 +17241,7 @@
     },
     {
       "Name": "buck-yeh-bux",
-      "Version": "1.12.7",
+      "Version": "1.13.2",
       "Description": "A supplemental C++ library with functionalities not directly supported from Modern C++ standard.",
       "homepage": "https://github.com/buck-yeh/bux",
       "License": "MIT",
@@ -17227,8 +17252,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-09-10",
-      "LastCommit": "5f03227410686646019e8e2dca4aad251286b3a7",
+      "LastModified": "2026-12-15",
+      "LastCommit": "82e620c7898a6489aa4e3dfa961f662e861f9114",
       "Features": []
     },
     {
@@ -17296,7 +17321,7 @@
     },
     {
       "Name": "bungee",
-      "Version": "2.4.39",
+      "Version": "2.4.43",
       "Description": "C++ library for time-stretching and pitch-shifting audio with high quality in realtime or offline",
       "homepage": "https://bungee.parabolaresearch.com",
       "License": "MPL-2.0",
@@ -17313,8 +17338,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-09",
-      "LastCommit": "f661310c222fb4eb80d8cae2fa0060455a1990fa",
+      "LastModified": "2026-12-10",
+      "LastCommit": "270d2fc8e8373c88ebd24e14db1e6539a58aa034",
       "Features": []
     },
     {
@@ -18591,7 +18616,7 @@
     },
     {
       "Name": "chadwick",
-      "Version": "0.11.0",
+      "Version": "0.12.0",
       "Description": "Suite of tools and C library for parsing Retrosheet baseball play-by-play and event files",
       "homepage": "http://www.chadwick-bureau.com",
       "License": "GPL-2.0-or-later",
@@ -18602,8 +18627,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-10-23",
-      "LastCommit": "40a678a192636131f04b3af79ba118d869effade",
+      "LastModified": "2026-12-14",
+      "LastCommit": "385b83236015cc852143c83e5898078008fc4fe8",
       "Features": []
     },
     {
@@ -18983,9 +19008,9 @@
     },
     {
       "Name": "clap-cleveraudio",
-      "Version": "1.2.10",
+      "Version": "1.2.11",
       "Description": "CLAP is an audio plugin ABI which defines a standard for Digital Audio Workstations and audio plugins to work together",
-      "homepage": "https://cleveraudio.org/",
+      "homepage": "https://cleveraudio.org",
       "License": "MIT",
       "Dependencies": [
         {
@@ -18997,8 +19022,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-07-14",
-      "LastCommit": "5b07169af04a996feae56e6112ed0ab6533b097c",
+      "LastModified": "2026-12-11",
+      "LastCommit": "7b1519d6a7191a13e520bff507910921219b1eb3",
       "Features": []
     },
     {
@@ -19440,7 +19465,7 @@
     },
     {
       "Name": "cmocka",
-      "Version": "2.0.4",
+      "Version": "2.0.5",
       "Description": "An elegant unit testing framework for C with support for mock objects",
       "homepage": "https://cmocka.org",
       "License": "Apache-2.0",
@@ -19454,8 +19479,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-02",
-      "LastCommit": "482599173236db817b160d91534de06860b5333a",
+      "LastModified": "2026-12-09",
+      "LastCommit": "e74025f3d57766db38654a27c29b4427b66fc52f",
       "Features": []
     },
     {
@@ -19783,7 +19808,7 @@
     },
     {
       "Name": "coinbase-advanced-cpp",
-      "Version": "2.1.1",
+      "Version": "2.2.0",
       "Description": "C++20 SDK for the Coinbase Advanced API (REST + WebSocket).",
       "homepage": "https://github.com/SlickQuant/coinbase-advanced-cpp",
       "License": "MIT",
@@ -19802,7 +19827,7 @@
         },
         {
           "name": "slick-net",
-          "version>=": "4.1.1"
+          "version>=": "4.3.1"
         },
         {
           "name": "vcpkg-cmake",
@@ -19813,8 +19838,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-10-22",
-      "LastCommit": "88e65048f46dbcd4c5a594f6f3ad531b03403ce6",
+      "LastModified": "2026-12-10",
+      "LastCommit": "d61bdbe8c18ee7c75b35268d153550ea6a17a7e1",
       "Features": []
     },
     {
@@ -20604,12 +20629,12 @@
     },
     {
       "Name": "cpp-async",
-      "Version": "1.2.0",
+      "Version": "1.3.0",
       "Description": "Support types and functions for C++20 coroutines",
       "homepage": "https://github.com/microsoft/cpp-async",
       "License": "MIT",
-      "LastModified": "2025-06-26",
-      "LastCommit": "a5cbcdd45ce33571c282a15129365074cad00ac9",
+      "LastModified": "2026-12-10",
+      "LastCommit": "607a5c9cd951aa8fd318644b797289eac5693b78",
       "Features": []
     },
     {
@@ -20880,6 +20905,40 @@
       "LastModified": "2022-03-25",
       "LastCommit": "ea5c1a6e5d3bcb0bd629ea10e780a061b530c34f",
       "Features": []
+    },
+    {
+      "Name": "cpp-rotor",
+      "Version": "0.41",
+      "Description": "Event loop friendly C++ actor micro-framework, supervisable",
+      "homepage": "https://github.com/basiliscos/cpp-rotor",
+      "License": "MIT",
+      "Dependencies": [
+        "boost-core",
+        "boost-date-time",
+        "boost-lockfree",
+        "boost-regex",
+        "boost-smart-ptr",
+        "boost-system",
+        "boost-unordered",
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "Features": {
+        "asio": {
+          "description": "Build the Boost.Asio event loop backend",
+          "dependencies": [
+            "boost-asio"
+          ]
+        }
+      },
+      "LastModified": "2026-12-10",
+      "LastCommit": "2600fa35cf90466494f74559d435d8aa865cca47"
     },
     {
       "Name": "cpp-smtpclient-library",
@@ -21291,7 +21350,7 @@
     {
       "Name": "cpptrace",
       "Version": "1.0.4",
-      "Port-Version": 2,
+      "Port-Version": 3,
       "Description": "Simple, portable, and self-contained stacktrace library for C++11 and newer",
       "homepage": "https://github.com/jeremy-rifkin/cpptrace",
       "License": "MIT",
@@ -21322,8 +21381,8 @@
           ]
         }
       },
-      "LastModified": "2026-07-01",
-      "LastCommit": "f00343ae06dfc9d12fbcc0534a5df96b786b1f6a"
+      "LastModified": "2026-12-10",
+      "LastCommit": "c0243157df89a52b915f6fb0acef1c3ce715ae9c"
     },
     {
       "Name": "cppunit",
@@ -22059,7 +22118,7 @@
     },
     {
       "Name": "cudnn-frontend",
-      "Version": "1.34.0",
+      "Version": "1.35.1",
       "Description": "cudnn_frontend provides a c++ wrapper for the cudnn backend API and samples on how to use it",
       "homepage": "https://github.com/NVIDIA/cudnn-frontend",
       "License": "Apache-2.0 AND MIT",
@@ -22076,8 +22135,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-06",
-      "LastCommit": "8e8ffe937fefe59d465d788adf8f51cc8a686d44",
+      "LastModified": "2026-12-14",
+      "LastCommit": "ab6f267533f4bf9db47bfe3a7e40cab948093465",
       "Features": []
     },
     {
@@ -22103,7 +22162,7 @@
     },
     {
       "Name": "curl",
-      "Version": "8.23.0",
+      "Version": "8.24.0",
       "Description": "A library for transferring data with URLs",
       "homepage": "https://curl.se/",
       "License": "curl AND ISC AND BSD-3-Clause",
@@ -22320,8 +22379,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-14",
-      "LastCommit": "357b1a6f8343064ca982a20771e420fcecfe7efc"
+      "LastModified": "2026-12-10",
+      "LastCommit": "d1d642fb45e8203675384f5c4863feecca0244d9"
     },
     {
       "Name": "curlcpp",
@@ -22614,6 +22673,29 @@
       "Features": []
     },
     {
+      "Name": "cycfi-infra",
+      "Version": "2026-10-09",
+      "Description": "Header-only support facilities used by Cycfi libraries",
+      "homepage": "https://github.com/cycfi/infra",
+      "License": "MIT",
+      "LastModified": "2026-12-11",
+      "LastCommit": "eeea3b495f0a87a93726db1c63c729668c71dda4",
+      "Features": []
+    },
+    {
+      "Name": "cycfi-q",
+      "Version": "1.5.5",
+      "Description": "Header-only C++20 audio DSP library by Cycfi",
+      "homepage": "https://cycfi.github.io/q/",
+      "License": null,
+      "Dependencies": [
+        "cycfi-infra"
+      ],
+      "LastModified": "2026-12-11",
+      "LastCommit": "eeea3b495f0a87a93726db1c63c729668c71dda4",
+      "Features": []
+    },
+    {
       "Name": "cyclonedds",
       "Version": "0.10.5",
       "Description": "Eclipse Cyclone DDS is a very performant and robust open-source implementation of the OMG DDS specification",
@@ -22821,7 +22903,7 @@
     },
     {
       "Name": "d3d12-memory-allocator",
-      "Version": "3.3.0",
+      "Version": "3.3.1",
       "Description": "Easy to integrate D3d12 memory allocation library from GPUOpen",
       "homepage": "https://gpuopen.com/d3d12-memory-allocator/",
       "License": "MIT",
@@ -22837,8 +22919,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-10",
-      "LastCommit": "4f959839f7a11df524ebbec5832b3f70f9badefe",
+      "LastModified": "2026-12-10",
+      "LastCommit": "799d65b6b426e06def9fb84a699f25a3ed0d9180",
       "Features": []
     },
     {
@@ -23449,7 +23531,7 @@
     },
     {
       "Name": "dbus",
-      "Version": "1.16.4",
+      "Version": "1.16.6",
       "Description": "D-Bus specification and reference implementation, including libdbus and dbus-daemon",
       "homepage": "https://gitlab.freedesktop.org/dbus/dbus",
       "License": "AFL-2.1 OR GPL-2.0-or-later",
@@ -23490,8 +23572,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-13",
-      "LastCommit": "3d22b64585ca026e881728fd87e541c23a611a43"
+      "LastModified": "2026-12-09",
+      "LastCommit": "26e590547794258cc20944b0b51cfb6b91eb15e8"
     },
     {
       "Name": "dbus-cxx",
@@ -24350,7 +24432,7 @@
     },
     {
       "Name": "dispenso",
-      "Version": "1.6.2",
+      "Version": "1.7.0",
       "Description": "A high-performance C++ library for parallel programming with thread pools, parallel for loops, futures, task graphs, and concurrent containers",
       "homepage": "https://github.com/facebookincubator/dispenso",
       "License": "MIT",
@@ -24365,8 +24447,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-08-20",
-      "LastCommit": "d924cf46865180f3e2f0839da9565c2573320035",
+      "LastModified": "2026-12-10",
+      "LastCommit": "1b8684647ee9b939927db3af292056024fdf68f9",
       "Features": []
     },
     {
@@ -24818,7 +24900,7 @@
     },
     {
       "Name": "drekar-launch-process-cpp",
-      "Version": "0.1.0",
+      "Version": "0.1.3",
       "Description": "Companion library for drekar-launch for C++",
       "homepage": "https://github.com/johnwason/drekar-launch-process-cpp",
       "License": "Apache-2.0",
@@ -24833,8 +24915,8 @@
           "host": true
         }
       ],
-      "LastModified": "2024-02-12",
-      "LastCommit": "e04f06596f902567f569e24c384183f56022b577",
+      "LastModified": "2026-12-11",
+      "LastCommit": "3e442c11df4a9b270c41c9c400baf3935bb80f6e",
       "Features": []
     },
     {
@@ -25648,7 +25730,7 @@
     },
     {
       "Name": "eccodes",
-      "Version": "2.50.1",
+      "Version": "2.50.2",
       "Description": "ECMWF GRIB, BUFR and GTS decoding and encoding library and tools",
       "homepage": "https://github.com/ecmwf/eccodes",
       "License": "Apache-2.0",
@@ -25697,8 +25779,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-07",
-      "LastCommit": "24451a334b422bd0f718da0cfc86c6b939261773"
+      "LastModified": "2026-12-10",
+      "LastCommit": "d8503b31b695e197a6ed7e0a3005f8f8dfa433b5"
     },
     {
       "Name": "ecm",
@@ -25853,7 +25935,7 @@
     },
     {
       "Name": "efsw",
-      "Version": "1.7.3",
+      "Version": "1.7.5",
       "Description": "efsw is a C++ cross-platform file system watcher and notifier.",
       "homepage": "https://github.com/SpartanJ/efsw",
       "License": "MIT AND Zlib",
@@ -25868,8 +25950,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-12",
-      "LastCommit": "825ab3e32451f971d8a83d0e4998c31f7ffd2a08",
+      "LastModified": "2026-12-10",
+      "LastCommit": "27e0dc796a7638ea7cfe2dcb439ddfb56afbfc5c",
       "Features": []
     },
     {
@@ -25943,7 +26025,7 @@
     {
       "Name": "elements",
       "Version": "1.0.2",
-      "Port-Version": 1,
+      "Port-Version": 2,
       "Description": "Elements is a lightweight, fine-grained, resolution independent, modular GUI library.",
       "homepage": "https://cycfi.github.io/elements",
       "License": "MIT",
@@ -25954,6 +26036,7 @@
           "name": "cairo",
           "platform": "!osx & !windows"
         },
+        "cycfi-infra",
         {
           "name": "fontconfig",
           "platform": "!osx & !windows"
@@ -25981,8 +26064,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-01",
-      "LastCommit": "1f55dc8010d5cca020e690cd51caeb98e92d276d",
+      "LastModified": "2026-12-11",
+      "LastCommit": "eeea3b495f0a87a93726db1c63c729668c71dda4",
       "Features": []
     },
     {
@@ -28673,7 +28756,7 @@
     },
     {
       "Name": "flatbuffers",
-      "Version": "25.12.19",
+      "Version": "26.12.11",
       "Description": "FlatBuffers is a cross platform serialization library architected for maximum memory efficiency. It allows you to directly access serialized data without parsing/unpacking it first, while still having great forwards/backwards compatibility.",
       "homepage": "https://google.github.io/flatbuffers/",
       "License": "Apache-2.0",
@@ -28691,8 +28774,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-02-09",
-      "LastCommit": "4da1e0dd963da6d9cfc1f8884836c649a0efe710",
+      "LastModified": "2026-12-14",
+      "LastCommit": "ea79ec75d15f03fb1ea62bf717703aa52f96d5fa",
       "Features": []
     },
     {
@@ -28842,7 +28925,7 @@
     },
     {
       "Name": "fluent-qt",
-      "Version": "1.13.0",
+      "Version": "1.13.3",
       "Description": "Fluent UI components for native Qt Widgets desktop applications.",
       "homepage": "https://github.com/calvinhxx/Fluent-Qt",
       "License": "MIT AND OFL-1.1",
@@ -28876,8 +28959,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-01",
-      "LastCommit": "145eec3eb04ea89feac439bb02eeacd90252e642",
+      "LastModified": "2026-12-11",
+      "LastCommit": "3fa586adbdb4096a52ebcfd257133396277cac34",
       "Features": []
     },
     {
@@ -28912,7 +28995,7 @@
     },
     {
       "Name": "fluidsynth",
-      "Version": "2.6.3",
+      "Version": "2.6.4",
       "Description": "FluidSynth reads and handles MIDI events from the MIDI input device. It is the software analogue of a MIDI synthesizer. FluidSynth can also play midifiles using a Soundfont.",
       "homepage": "https://github.com/FluidSynth/fluidsynth",
       "License": "LGPL-2.1-or-later",
@@ -28958,8 +29041,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-23",
-      "LastCommit": "56173540481fa4f0e9a845420e71b54ea7822f17"
+      "LastModified": "2026-12-14",
+      "LastCommit": "0170365f2ac2048e9ef5ab5faffa4064d803867d"
     },
     {
       "Name": "flux",
@@ -29448,7 +29531,7 @@
     },
     {
       "Name": "freerdp",
-      "Version": "3.32.2",
+      "Version": "3.34.1",
       "Description": "A free implementation of the Remote Desktop Protocol (RDP)",
       "homepage": "https://github.com/FreeRDP/FreeRDP",
       "License": "Apache-2.0 AND BSD-3-Clause AND LicenseRef-Public-Domain",
@@ -29526,8 +29609,8 @@
           "supports": "!android & !ios & !windows & !osx"
         }
       },
-      "LastModified": "2026-10-21",
-      "LastCommit": "c57645dd4a3b4767c0ced3d978eb5e4008bbef0f"
+      "LastModified": "2026-12-15",
+      "LastCommit": "d3825deba206d3def4c5038973b0bbb825d8e333"
     },
     {
       "Name": "freetds",
@@ -29687,10 +29770,10 @@
     },
     {
       "Name": "frei0r",
-      "Version": "3.5.0",
+      "Version": "3.8.1",
       "Description": "A large collection of free and portable video plugins",
-      "homepage": "https://frei0r.dyne.org/",
-      "License": "GPL-2.0-or-later",
+      "homepage": "https://dyne.org/frei0r/",
+      "License": "GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND Zlib",
       "Supports": "!(static & windows)",
       "Dependencies": [
         {
@@ -29714,10 +29797,19 @@
           "dependencies": [
             "opencv"
           ]
+        },
+        "opengl": {
+          "description": "Enable plugins dependent upon OpenGL",
+          "supports": "linux",
+          "license": "GPL-2.0-only",
+          "dependencies": [
+            "egl",
+            "stb"
+          ]
         }
       },
-      "LastModified": "2026-09-10",
-      "LastCommit": "cb5a41b03cde4086d554b3f3e2eac39206b16eda"
+      "LastModified": "2026-12-14",
+      "LastCommit": "83cddb0d413aa370b2f16f2042aaffa2e67a2395"
     },
     {
       "Name": "fribidi",
@@ -31155,7 +31247,7 @@
     },
     {
       "Name": "ggml",
-      "Version": "1.0.0",
+      "Version": "1.2.0",
       "Description": "Tensor library for machine learning",
       "homepage": "https://github.com/ggml-org/ggml",
       "License": "MIT",
@@ -31202,6 +31294,7 @@
         },
         "vulkan": {
           "description": "Enable Vulkan support",
+          "supports": "!(x86 | arm32 | wasm32)",
           "dependencies": [
             {
               "name": "ggml",
@@ -31225,8 +31318,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-16",
-      "LastCommit": "84e58563032bb075099ba791572aca3d189ffb52"
+      "LastModified": "2026-12-09",
+      "LastCommit": "3a05e733cb7f1740214b9e3476b6bf5b7a6aaae6"
     },
     {
       "Name": "ghc-filesystem",
@@ -34498,9 +34591,10 @@
     {
       "Name": "graphicsmagick",
       "Version": "1.3.49",
+      "Port-Version": 1,
       "Description": "Image processing library",
       "homepage": "http://www.graphicsmagick.org/",
-      "License": "MIT",
+      "License": null,
       "Dependencies": [
         "bzip2",
         {
@@ -34520,8 +34614,8 @@
         },
         "zlib"
       ],
-      "LastModified": "2026-11-04",
-      "LastCommit": "eee40e2801892703be2b86483860b0f375a56bb6",
+      "LastModified": "2026-12-14",
+      "LastCommit": "912a0edc0f3735364dbb855ee0eb6b69418fdf5f",
       "Features": []
     },
     {
@@ -37212,6 +37306,7 @@
     {
       "Name": "hdf5",
       "Version": "2.3.0",
+      "Port-Version": 1,
       "Description": "HDF5 is a data model, library, and file format for storing and managing data",
       "homepage": "https://www.hdfgroup.org/downloads/hdf5/",
       "License": "BSD-3-Clause",
@@ -37280,8 +37375,8 @@
           ]
         }
       },
-      "LastModified": "2026-12-03",
-      "LastCommit": "1353b119a56cddfb19785e92c349caab65bfa466"
+      "LastModified": "2026-12-10",
+      "LastCommit": "00c898c661adeff1b20fcfaa28dd4adc209d2707"
     },
     {
       "Name": "hdr-histogram",
@@ -39150,7 +39245,7 @@
     },
     {
       "Name": "inflatelib",
-      "Version": "0.3.0",
+      "Version": "1.0.0",
       "Description": "A Deflate and Deflate64 decompression library",
       "homepage": "https://github.com/microsoft/inflatelib",
       "License": "MIT",
@@ -39164,8 +39259,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-09-09",
-      "LastCommit": "f781d9387e4684783e69e136e2e124ff4660bffc",
+      "LastModified": "2026-12-09",
+      "LastCommit": "3844c016bf30f6371cfc9cf79afa27bf15a4004a",
       "Features": []
     },
     {
@@ -40366,7 +40461,7 @@
     },
     {
       "Name": "jsoncpp",
-      "Version": "1.9.6",
+      "Version": "1.9.8",
       "Description": "JsonCpp is a C++ library that allows manipulating JSON values, including serialization and deserialization to and from strings. It can also preserve existing comment in unserialization/serialization steps, making it a convenient format to store user input files.",
       "homepage": "https://github.com/open-source-parsers/jsoncpp",
       "License": "MIT",
@@ -40380,8 +40475,8 @@
           "host": true
         }
       ],
-      "LastModified": "2024-09-23",
-      "LastCommit": "7a23bce58a7bad782b1087228759777556be3463",
+      "LastModified": "2026-12-09",
+      "LastCommit": "3687370b4936bd56df2dcb81a710b888ba507c6c",
       "Features": []
     },
     {
@@ -40736,7 +40831,7 @@
     },
     {
       "Name": "kalshi-cpp",
-      "Version": "0.12.0",
+      "Version": "0.14.0",
       "Description": "C++23 client for Kalshi's Predictions API: every REST operation and WebSocket channel.",
       "homepage": "https://github.com/Reddimus/kalshi-cpp",
       "Documentation": "https://reddimus.github.io/kalshi-cpp/",
@@ -40756,8 +40851,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-03",
-      "LastCommit": "96b6ba0e2ef52cc459508fdecc1d64d82f821df8",
+      "LastModified": "2026-12-11",
+      "LastCommit": "7e92e388f56900bf2e0edc7dea01d93b36463f42",
       "Features": []
     },
     {
@@ -43745,6 +43840,7 @@
     {
       "Name": "kholidays",
       "Version": "6.32.0",
+      "Port-Version": 1,
       "Description": "Holiday calculation library",
       "homepage": "https://invent.kde.org/frameworks/kholidays",
       "Documentation": "https://api.kde.org/kholidays-index.html",
@@ -43788,8 +43884,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-24",
-      "LastCommit": "c0706c6ec04ffaa774f72da8d661935ae65848b3"
+      "LastModified": "2026-12-12",
+      "LastCommit": "d07e37a8b507a250a09696253b41e1a82df0240e"
     },
     {
       "Name": "ki18n",
@@ -44468,6 +44564,83 @@
       "Features": []
     },
     {
+      "Name": "knewstuff",
+      "Version": "6.32.0",
+      "Description": "Framework for downloading and sharing additional application data",
+      "homepage": "https://invent.kde.org/frameworks/knewstuff",
+      "Documentation": "https://api.kde.org/knewstuff-index.html",
+      "License": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND (LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL) AND (GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL) AND BSD-2-Clause AND CC0-1.0",
+      "Dependencies": [
+        "attica",
+        "ecm",
+        {
+          "name": "gettext",
+          "host": true,
+          "features": [
+            "tools"
+          ]
+        },
+        "karchive",
+        "kcmutils",
+        "kconfig",
+        {
+          "name": "kcoreaddons",
+          "features": [
+            "qml"
+          ]
+        },
+        {
+          "name": "ki18n",
+          "features": [
+            "qml"
+          ]
+        },
+        "kirigami",
+        "kpackage",
+        "kwidgetsaddons",
+        {
+          "name": "qtbase",
+          "default-features": false,
+          "features": [
+            "network",
+            "widgets"
+          ]
+        },
+        {
+          "name": "qtdeclarative",
+          "default-features": false
+        },
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "Features": {
+        "designerplugin": {
+          "description": "Build Qt Designer plugin",
+          "supports": "!static",
+          "dependencies": [
+            {
+              "name": "qttools",
+              "default-features": false,
+              "features": [
+                "designer"
+              ]
+            }
+          ]
+        },
+        "translations": {
+          "description": "Build and install translation files"
+        }
+      },
+      "LastModified": "2026-12-11",
+      "LastCommit": "f91a68f9e16a7bb0f1fe2afad6c06c534392cc58"
+    },
+    {
       "Name": "knncolle",
       "Version": "3.1.1",
       "Description": "Collection of KNN algorithms in C++ ",
@@ -44647,6 +44820,7 @@
     {
       "Name": "kpackage",
       "Version": "6.32.0",
+      "Port-Version": 1,
       "Description": "Library to load and install packages of non binary files as they were a plugin",
       "homepage": "https://invent.kde.org/frameworks/kpackage",
       "Documentation": "https://api.kde.org/kpackage-index.html",
@@ -44689,8 +44863,56 @@
           "description": "Build and install translation files"
         }
       },
-      "LastModified": "2026-11-24",
-      "LastCommit": "c0706c6ec04ffaa774f72da8d661935ae65848b3"
+      "LastModified": "2026-12-12",
+      "LastCommit": "d07e37a8b507a250a09696253b41e1a82df0240e"
+    },
+    {
+      "Name": "kparts",
+      "Version": "6.32.0",
+      "Description": "Plugin framework for user interface components",
+      "homepage": "https://invent.kde.org/frameworks/kparts",
+      "Documentation": "https://api.kde.org/kparts-index.html",
+      "License": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later",
+      "Dependencies": [
+        "ecm",
+        {
+          "name": "gettext",
+          "host": true,
+          "features": [
+            "tools"
+          ]
+        },
+        "kconfig",
+        "kcoreaddons",
+        "ki18n",
+        "kio",
+        "kjobwidgets",
+        "kservice",
+        "kwidgetsaddons",
+        "kxmlgui",
+        {
+          "name": "qtbase",
+          "default-features": false,
+          "features": [
+            "widgets"
+          ]
+        },
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "Features": {
+        "translations": {
+          "description": "Build translations"
+        }
+      },
+      "LastModified": "2026-12-11",
+      "LastCommit": "b8427be3c7291101132526cf3a3f91a6e3faaa5c"
     },
     {
       "Name": "kplotting",
@@ -45100,8 +45322,7 @@
     },
     {
       "Name": "kubazip",
-      "Version": "0.3.15",
-      "Port-Version": 1,
+      "Version": "0.3.16",
       "Description": "A portable, simple zip library written in C",
       "homepage": "https://github.com/kuba--/zip",
       "License": "MIT",
@@ -45115,8 +45336,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-21",
-      "LastCommit": "504152f3f2a9fc3290c4214d05ff641be2c9b4c1",
+      "LastModified": "2026-12-14",
+      "LastCommit": "bf8c3105149b710563c4aaadd33716386ca6213d",
       "Features": []
     },
     {
@@ -45217,6 +45438,7 @@
     {
       "Name": "kwallet",
       "Version": "6.32.0",
+      "Port-Version": 1,
       "Description": "Safe desktop-wide storage for passwords",
       "homepage": "https://invent.kde.org/frameworks/kwallet",
       "Documentation": "https://api.kde.org/kwallet-index.html",
@@ -45245,8 +45467,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-24",
-      "LastCommit": "c0706c6ec04ffaa774f72da8d661935ae65848b3",
+      "LastModified": "2026-12-12",
+      "LastCommit": "d07e37a8b507a250a09696253b41e1a82df0240e",
       "Features": []
     },
     {
@@ -45746,7 +45968,7 @@
     },
     {
       "Name": "lemon-parser-generator",
-      "Version": "3.54.1",
+      "Version": "3.55.0",
       "Description": "The Lemon program is an LALR(1) parser generator. It takes a context free grammar and converts it into a subroutine that will parse a file using that grammar.",
       "homepage": "https://www.hwaci.com/sw/lemon/index.html",
       "License": "blessing",
@@ -45757,8 +45979,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-10-27",
-      "LastCommit": "e7119e388296a0e9edb83a7df07a3a4b05d6ee68",
+      "LastModified": "2026-12-09",
+      "LastCommit": "8f2b5898656a4b1d6fa0f05b82c89b5580230c11",
       "Features": []
     },
     {
@@ -45882,7 +46104,7 @@
     },
     {
       "Name": "level-zero",
-      "Version": "1.36.0",
+      "Version": "1.37.0",
       "Description": "oneAPI Level Zero Specification Headers and Loader.",
       "homepage": "https://github.com/oneapi-src/level-zero",
       "License": "MIT AND Apache-2.0",
@@ -45897,8 +46119,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-01",
-      "LastCommit": "18201f3f999289cbf05ce04ce2137c0ee5d0cc05",
+      "LastModified": "2026-12-14",
+      "LastCommit": "f9d5fbdc980b7aa62733d60a4102995d07abc9e3",
       "Features": []
     },
     {
@@ -46626,7 +46848,7 @@
     },
     {
       "Name": "libbson",
-      "Version": "2.6.0",
+      "Version": "2.6.1",
       "Description": "libbson is a library providing useful routines related to building, parsing, and iterating BSON documents.",
       "homepage": "https://github.com/mongodb/mongo-c-driver/tree/master/src/libbson",
       "License": null,
@@ -46640,8 +46862,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-02",
-      "LastCommit": "01da57ed2ceba87d84ed19ef57dce7db0abf7878",
+      "LastModified": "2026-12-10",
+      "LastCommit": "0dd40d9109fe8ba51ef830f351234549de3b6adc",
       "Features": []
     },
     {
@@ -46730,13 +46952,14 @@
     {
       "Name": "libcanberra",
       "Version": "0.30",
-      "Port-Version": 4,
+      "Port-Version": 5,
       "Description": "An implementation of the XDG Sound Theme and Name Specifications, for generating event sounds on free desktops",
       "homepage": "http://0pointer.de/lennart/projects/libcanberra/",
       "License": "LGPL-2.1-or-later",
-      "Supports": "!windows | mingw",
+      "Supports": "(!windows | mingw) & !android",
       "Dependencies": [
         "gettext",
+        "libltdl",
         "libvorbis"
       ],
       "Default-Features": [
@@ -46790,14 +47013,18 @@
           "description": "Enable optional null output"
         },
         "oss": {
-          "description": "Enable optional OSS support"
+          "description": "Enable optional OSS support",
+          "supports": "linux | bsd"
         },
         "pulse": {
-          "description": "Enable optional PulseAudio support"
+          "description": "Enable optional PulseAudio support",
+          "dependencies": [
+            "pulseaudio"
+          ]
         }
       },
-      "LastModified": "2022-11-08",
-      "LastCommit": "e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3"
+      "LastModified": "2026-12-11",
+      "LastCommit": "ddc32e25ccca02937f6014d7c1c408fa38ad177d"
     },
     {
       "Name": "libcap",
@@ -47191,7 +47418,7 @@
     },
     {
       "Name": "libczi",
-      "Version": "0.73.0",
+      "Version": "0.73.3",
       "Description": "library to read and write CZI files.",
       "homepage": "https://github.com/ZEISS/libczi",
       "License": null,
@@ -47234,8 +47461,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-27",
-      "LastCommit": "ba33ef1a2fb3c6519e819cd767bb8fd1677f1323"
+      "LastModified": "2026-12-10",
+      "LastCommit": "fa53f2bafd184d00a0441df3bc760e28668893c9"
     },
     {
       "Name": "libdaemon",
@@ -47611,7 +47838,8 @@
     },
     {
       "Name": "libdwarf",
-      "Version": "2.3.3",
+      "Version": "2.3.4",
+      "Port-Version": 1,
       "Description": "A library for reading DWARF2 and later DWARF.",
       "homepage": "https://github.com/davea42/libdwarf-code",
       "License": null,
@@ -47627,8 +47855,8 @@
         "zlib",
         "zstd"
       ],
-      "LastModified": "2026-10-03",
-      "LastCommit": "f77c3a8c05623fb02ff062ba41e6f5f9db97cde0",
+      "LastModified": "2026-12-10",
+      "LastCommit": "c0243157df89a52b915f6fb0acef1c3ce715ae9c",
       "Features": []
     },
     {
@@ -47656,7 +47884,7 @@
     },
     {
       "Name": "libe57format",
-      "Version": "3.4.1",
+      "Version": "3.5.0",
       "Description": "A library to provide read & write support for the E57 file format.",
       "homepage": "https://github.com/asmaloney/libE57Format",
       "License": "BSL-1.0",
@@ -47675,8 +47903,8 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-09-21",
-      "LastCommit": "fa8cbe73287ce9e1924a73fef9b58d5b736bb4f9",
+      "LastModified": "2026-12-11",
+      "LastCommit": "466c0378a43af67d636b40097226e6a4e37de4b0",
       "Features": []
     },
     {
@@ -48624,10 +48852,10 @@
     {
       "Name": "libgme",
       "Version": "0.6.3",
-      "Port-Version": 1,
+      "Port-Version": 2,
       "Description": "Video game music file emulation/playback library",
-      "homepage": "https://bitbucket.org/mpyne/game-music-emu/wiki/Home",
-      "License": "LGPL-2.1-or-later OR GPL-2.0-or-later",
+      "homepage": "https://github.com/libgme/game-music-emu",
+      "License": "LGPL-2.1-or-later",
       "Dependencies": [
         {
           "name": "vcpkg-cmake",
@@ -48684,8 +48912,8 @@
           ]
         }
       },
-      "LastModified": "2025-09-10",
-      "LastCommit": "5ed70064390f11112c34b91a6382bba0fdc1706d"
+      "LastModified": "2026-12-10",
+      "LastCommit": "17d16f55cc465c843f9d847caf27fb970079f11c"
     },
     {
       "Name": "libgnutls",
@@ -49037,9 +49265,10 @@
     {
       "Name": "libheif",
       "Version": "1.23.7",
+      "Port-Version": 1,
       "Description": "libheif is an HEIF and AVIF file format decoder and encoder.",
       "homepage": "http://www.libheif.org/",
-      "License": "LGPL-3.0-only AND MIT",
+      "License": "LGPL-3.0-or-later AND MIT",
       "Supports": "!xbox",
       "Dependencies": [
         {
@@ -49070,6 +49299,9 @@
             "dav1d"
           ]
         },
+        "enable-plugin-loading": {
+          "description": "Enable loading external plugins."
+        },
         "gdk-pixbuf": {
           "description": "Plugin for gdk-pixbuf",
           "supports": "!windows | mingw",
@@ -49086,7 +49318,7 @@
         },
         "header-compression": {
           "description": "Support for HEIF header compression",
-          "license": "LGPL-3.0-only",
+          "license": "LGPL-3.0-or-later",
           "dependencies": [
             "brotli",
             "zlib"
@@ -49101,7 +49333,7 @@
         },
         "iso23001-17": {
           "description": "Support for ISO23001-17 (uncompressed) codec",
-          "license": "LGPL-3.0-only",
+          "license": "LGPL-3.0-or-later",
           "dependencies": [
             "brotli",
             "zlib"
@@ -49164,8 +49396,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-26",
-      "LastCommit": "d7b4974a4199586fda8201d74f80cacaaa27368d"
+      "LastModified": "2026-12-10",
+      "LastCommit": "b7231dbf6f3963041f39f89a6fe3765528c5e3b3"
     },
     {
       "Name": "libhsplasma",
@@ -50221,10 +50453,10 @@
     },
     {
       "Name": "libmariadb",
-      "Version": "3.4.11",
+      "Version": "3.4.12",
       "Description": "MariaDB Connector/C is used to connect C/C++ applications to MariaDB and MySQL databases",
       "homepage": "https://github.com/mariadb-corporation/mariadb-connector-c",
-      "License": "LGPL-2.1-or-later",
+      "License": "LGPL-2.1-or-later AND dtoa AND PHP-3.0 AND PHP-3.01",
       "Supports": "!uwp & !xbox",
       "Dependencies": [
         {
@@ -50274,8 +50506,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-01",
-      "LastCommit": "7db2ccd19135a62086817b186712cea192ab7358"
+      "LastModified": "2026-12-10",
+      "LastCommit": "ba0a3af9dbabc56fb515bf9d43f0ab12f95668f0"
     },
     {
       "Name": "libmatio-cpp",
@@ -50298,6 +50530,28 @@
       ],
       "LastModified": "2025-03-29",
       "LastCommit": "acd5bba5aac8b6573b5f6f463dc0341ac0ee6fa4",
+      "Features": []
+    },
+    {
+      "Name": "libmavlike",
+      "Version": "2026-09-28",
+      "Description": "MAVLink message library with a message set defined at runtime from XML; the fork of libmav used by MAVSDK.",
+      "homepage": "https://github.com/julianoes/libmavlike",
+      "License": "BSD-3-Clause",
+      "Dependencies": [
+        "picosha2",
+        "tinyxml2",
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-14",
+      "LastCommit": "5047fd85fd2145254c763ab091648d2b0825eb38",
       "Features": []
     },
     {
@@ -50560,8 +50814,9 @@
     },
     {
       "Name": "libmorton",
-      "Version": "0.2.12",
+      "Version": "0.2.13",
       "Description": "Header-only library for encoding/decoding Morton codes in/from 2D/3D coordinates",
+      "License": "MIT",
       "Dependencies": [
         {
           "name": "vcpkg-cmake",
@@ -50572,8 +50827,8 @@
           "host": true
         }
       ],
-      "LastModified": "2023-10-19",
-      "LastCommit": "d524a380386d799e37ab29634834b1818c07164a",
+      "LastModified": "2026-12-09",
+      "LastCommit": "ff570be7d7c01cbf907379389f4c66cf1eef2bc2",
       "Features": []
     },
     {
@@ -51365,10 +51620,10 @@
     },
     {
       "Name": "liboqs",
-      "Version": "0.15.0",
+      "Version": "0.17.0",
       "Description": "open source C library for quantum-safe cryptographic algorithms.",
-      "homepage": "https://openquantumsafe.org/",
-      "License": "MIT",
+      "homepage": "https://openquantumsafe.org",
+      "License": "MIT AND Apache-2.0",
       "Supports": "!uwp & !(windows & static)",
       "Dependencies": [
         "openssl",
@@ -51381,8 +51636,8 @@
           "host": true
         }
       ],
-      "LastModified": "2025-11-18",
-      "LastCommit": "a196e0a40b97343c306b9dc0044a09d8ba6afbcf",
+      "LastModified": "2026-12-14",
+      "LastCommit": "eff5b6c334b73268f27ef7f35fd40b726d0cf221",
       "Features": []
     },
     {
@@ -53106,11 +53361,10 @@
     },
     {
       "Name": "libsoup",
-      "Version": "3.8.1",
-      "Port-Version": 1,
+      "Version": "3.8.2",
       "Description": "HTTP Library for GLib",
       "homepage": "https://libsoup.gnome.org",
-      "License": "LGPL-2.0-or-later",
+      "License": "LGPL-2.0-or-later AND LGPL-2.1-or-later",
       "Supports": "!uwp & !xbox",
       "Dependencies": [
         "glib",
@@ -53146,8 +53400,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-09",
-      "LastCommit": "8ebb96dbd732ad77fb4f38cb2b77663c6e3f41a6"
+      "LastModified": "2026-12-14",
+      "LastCommit": "8d5429d3809830f27dfd41ac8ed56051789aa297"
     },
     {
       "Name": "libspatialindex",
@@ -54279,7 +54533,7 @@
     },
     {
       "Name": "libupnp",
-      "Version": "22.3.0",
+      "Version": "22.4.1",
       "Description": "libupnp: Build UPnP-compliant control points, devices, and bridges on several operating systems.",
       "homepage": "https://pupnp.github.io/pupnp/",
       "License": "BSD-3-Clause AND ISC AND LicenseRef-HP-1989-variant AND LicenseRef-Public-Domain",
@@ -54312,8 +54566,8 @@
           "description": "Enable integrated webserver"
         }
       },
-      "LastModified": "2026-12-02",
-      "LastCommit": "dacb267cc391f3b0bc32dff4d26afb2417ee41de"
+      "LastModified": "2026-12-14",
+      "LastCommit": "c291a39ba8918390196661746cb10f28686ef9f1"
     },
     {
       "Name": "liburcu",
@@ -54781,11 +55035,11 @@
     },
     {
       "Name": "libvpx",
-      "Version": "1.16.0",
-      "Port-Version": 3,
+      "Version": "1.17.0",
       "Description": "The reference software implementation for the video coding formats VP8 and VP9.",
       "homepage": "https://github.com/webmproject/libvpx",
       "License": "BSD-3-Clause AND ISC",
+      "Supports": "!arm64ec & !(ios & !arm)",
       "Dependencies": [
         {
           "name": "vcpkg-cmake-get-vars",
@@ -54800,13 +55054,10 @@
       "Features": {
         "highbitdepth": {
           "description": "use VP9 high bit depth (10/12) profiles"
-        },
-        "realtime": {
-          "description": "enable this option while building for real-time encoding"
         }
       },
-      "LastModified": "2026-08-15",
-      "LastCommit": "b1a9ffcf749df96638bfebc8640e9c807cf45c0b"
+      "LastModified": "2026-12-10",
+      "LastCommit": "5c1e7166deb9bc7232d5f0719b848c904fdc8a68"
     },
     {
       "Name": "libwandio",
@@ -55101,10 +55352,9 @@
     },
     {
       "Name": "libx11",
-      "Version": "1.8.1",
-      "Port-Version": 6,
+      "Version": "1.8.14",
       "Description": "The X Window System is a network-transparent window system that was designed at MIT.",
-      "homepage": "https://www.x.org/wiki/",
+      "homepage": "https://www.x.org",
       "License": "MIT",
       "Dependencies": [
         "bzip2",
@@ -55124,8 +55374,8 @@
         "xproto",
         "xtrans"
       ],
-      "LastModified": "2026-07-28",
-      "LastCommit": "13089abb1790559b60119758e7aebf9019d69a51",
+      "LastModified": "2026-12-10",
+      "LastCommit": "50148a28eff131ab790ec49383ac5d27ebb2ea59",
       "Features": []
     },
     {
@@ -56559,7 +56809,7 @@
     },
     {
       "Name": "llama-cpp",
-      "Version": "1.0.0",
+      "Version": "1.1.1",
       "Description": "LLM inference in C/C++",
       "homepage": "https://github.com/ggml-org/llama.cpp",
       "License": "MIT AND Unlicense",
@@ -56570,7 +56820,7 @@
         },
         {
           "name": "ggml",
-          "version>=": "1.0.0"
+          "version>=": "1.2.0"
         },
         "nlohmann-json",
         {
@@ -56615,8 +56865,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-16",
-      "LastCommit": "84e58563032bb075099ba791572aca3d189ffb52"
+      "LastModified": "2026-12-09",
+      "LastCommit": "3a05e733cb7f1740214b9e3476b6bf5b7a6aaae6"
     },
     {
       "Name": "llfio",
@@ -57892,7 +58142,7 @@
     },
     {
       "Name": "luau",
-      "Version": "0.749",
+      "Version": "0.750",
       "Description": "A fast, small, safe, gradually typed embeddable scripting language derived from Lua",
       "homepage": "https://github.com/luau-lang/luau",
       "License": "MIT",
@@ -57912,8 +58162,8 @@
           "supports": "!uwp"
         }
       },
-      "LastModified": "2026-12-07",
-      "LastCommit": "18148ac1cff42d7674d2c95f1c30ed5fa755ed98"
+      "LastModified": "2026-12-11",
+      "LastCommit": "6e5bf556148510f617bd0fa9ccafed37c5e325f2"
     },
     {
       "Name": "lunarg-vulkantools",
@@ -59451,12 +59701,11 @@
     },
     {
       "Name": "manifold",
-      "Version": "3.5.5",
+      "Version": "4.0.0",
       "Description": "Geometry library for topological robustness.",
       "homepage": "https://github.com/elalish/manifold",
       "License": "Apache-2.0",
       "Dependencies": [
-        "clipper2",
         {
           "name": "vcpkg-cmake",
           "host": true
@@ -59466,8 +59715,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-16",
-      "LastCommit": "9add85b86439e3ffdb920b96b890fb782eff0824",
+      "LastModified": "2026-12-10",
+      "LastCommit": "5f9d90f9547ba4c967721a59249dacbb2744c711",
       "Features": []
     },
     {
@@ -59820,7 +60069,7 @@
     },
     {
       "Name": "mariadb-connector-cpp",
-      "Version": "1.1.5",
+      "Version": "1.1.9",
       "Description": "Connector/c++ for MariaDB.",
       "homepage": "https://mariadb.com/docs/appdev/connector-cpp/",
       "License": "LGPL-2.1-or-later",
@@ -59838,8 +60087,8 @@
           "host": true
         }
       ],
-      "LastModified": "2024-09-20",
-      "LastCommit": "4efb299be7d7e1d41c932d9147bf3e7d4733b6b0",
+      "LastModified": "2026-12-11",
+      "LastCommit": "6284300963898462767b8a2bd59a43194f224f00",
       "Features": []
     },
     {
@@ -59916,7 +60165,7 @@
     },
     {
       "Name": "mas-bandwidth-netcode",
-      "Version": "1.4.3",
+      "Version": "1.5.0",
       "Description": "A secure client/server protocol for multiplayer games built on top of UDP.",
       "homepage": "https://github.com/mas-bandwidth/netcode",
       "License": "BSD-3-Clause",
@@ -59925,15 +60174,19 @@
         {
           "name": "vcpkg-cmake",
           "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
         }
       ],
-      "LastModified": "2026-08-10",
-      "LastCommit": "ddd110b8a05cda14b8f1b0333a1d80c4fb6f16cd",
+      "LastModified": "2026-12-14",
+      "LastCommit": "90312556e2189565e0d10c231bc28f8b82ccdded",
       "Features": []
     },
     {
       "Name": "mas-bandwidth-reliable",
-      "Version": "1.4.0",
+      "Version": "1.4.6",
       "Description": "A simple packet acknowledgement system for UDP-based protocols.",
       "homepage": "https://github.com/mas-bandwidth/reliable",
       "License": "BSD-3-Clause",
@@ -59943,13 +60196,13 @@
           "host": true
         }
       ],
-      "LastModified": "2026-08-10",
-      "LastCommit": "ddd110b8a05cda14b8f1b0333a1d80c4fb6f16cd",
+      "LastModified": "2026-12-14",
+      "LastCommit": "90312556e2189565e0d10c231bc28f8b82ccdded",
       "Features": []
     },
     {
       "Name": "mas-bandwidth-serialize",
-      "Version": "1.15.0",
+      "Version": "2.2.0",
       "Description": "A simple bitpacking serializer for C++.",
       "homepage": "https://github.com/mas-bandwidth/serialize",
       "License": "BSD-3-Clause",
@@ -59963,29 +60216,42 @@
           "host": true
         }
       ],
-      "LastModified": "2026-08-27",
-      "LastCommit": "6feb75febb1c756ad09cd1677b20f9a284332b87",
+      "LastModified": "2026-12-14",
+      "LastCommit": "90312556e2189565e0d10c231bc28f8b82ccdded",
       "Features": []
     },
     {
       "Name": "mas-bandwidth-yojimbo",
-      "Version": "1.11.0",
+      "Version": "1.16.1",
       "Description": "A network library for client/server games written in C++, designed around the networking requirements of competitive multiplayer games.",
       "homepage": "https://github.com/mas-bandwidth/yojimbo",
       "License": "BSD-3-Clause",
       "Dependencies": [
         "libsodium",
-        "mas-bandwidth-netcode",
-        "mas-bandwidth-reliable",
-        "mas-bandwidth-serialize",
+        {
+          "name": "mas-bandwidth-netcode",
+          "version>=": "1.5.0"
+        },
+        {
+          "name": "mas-bandwidth-reliable",
+          "version>=": "1.4.6"
+        },
+        {
+          "name": "mas-bandwidth-serialize",
+          "version>=": "2.2.0"
+        },
         "tlsf",
         {
           "name": "vcpkg-cmake",
           "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
         }
       ],
-      "LastModified": "2026-08-31",
-      "LastCommit": "b42535f3e4001029e43149e24a8fa24975d8796a",
+      "LastModified": "2026-12-14",
+      "LastCommit": "90312556e2189565e0d10c231bc28f8b82ccdded",
       "Features": []
     },
     {
@@ -60423,6 +60689,47 @@
       "Features": []
     },
     {
+      "Name": "mavlink",
+      "Version": "2026-09-28",
+      "Description": "MAVLink (Micro Air Vehicle Link) protocol: the message definitions of every dialect and the C headers generated from them.",
+      "homepage": "https://mavlink.io/",
+      "License": "MIT AND LGPL-3.0-only AND BSD-3-Clause",
+      "Dependencies": [
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-11",
+      "LastCommit": "8368ff802ace7d599c4293befc3718a4ec324d78",
+      "Features": []
+    },
+    {
+      "Name": "mavlink-libevents",
+      "Version": "2026-09-28",
+      "Description": "MAVLink events interface: parser for event metadata and health and arming checks, and the receive protocol.",
+      "homepage": "https://github.com/mavlink/libevents",
+      "License": "BSD-3-Clause",
+      "Dependencies": [
+        "nlohmann-json",
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-14",
+      "LastCommit": "b79939128d63f676aa452954c99a7d9efed4ef2f",
+      "Features": []
+    },
+    {
       "Name": "mbedtls",
       "Version": "3.6.5",
       "Port-Version": 1,
@@ -60740,25 +61047,23 @@
     },
     {
       "Name": "mesa",
-      "Version": "26.3.1",
+      "Version": "26.3.2",
       "Description": "Mesa - The 3D Graphics Library",
       "homepage": "https://www.mesa3d.org",
       "License": "MIT AND BSL-1.0 AND SGI-B-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
-      "Supports": "!(windows & arm) & !staticcrt & !uwp",
+      "Supports": "(windows | linux | osx) & !(windows & arm) & !staticcrt & !uwp",
       "Dependencies": [
         {
           "name": "directx-headers",
           "platform": "windows"
         },
         {
-          "name": "llvm",
-          "default-features": false,
-          "features": [
-            "enable-rtti",
-            "target-x86",
-            "tools"
-          ],
-          "platform": "windows"
+          "name": "elfutils",
+          "platform": "linux"
+        },
+        {
+          "name": "expat",
+          "platform": "linux"
         },
         {
           "name": "vcpkg-get-python-packages",
@@ -60772,35 +61077,47 @@
         "zstd"
       ],
       "Default-Features": [
-        "gles1",
-        "gles2",
         {
-          "name": "llvm",
-          "platform": "(x64 | x86) & !android"
+          "name": "d3d12",
+          "platform": "windows"
+        },
+        {
+          "name": "gles1",
+          "platform": "windows"
+        },
+        {
+          "name": "gles2",
+          "platform": "windows"
+        },
+        {
+          "name": "kosmickrisp",
+          "platform": "osx"
+        },
+        {
+          "name": "lavapipe",
+          "platform": "windows | linux | osx"
+        },
+        {
+          "name": "llvmpipe",
+          "platform": "windows | linux"
+        },
+        {
+          "name": "opengl",
+          "platform": "windows | linux"
+        },
+        {
+          "name": "wayland",
+          "platform": "linux"
+        },
+        {
+          "name": "x11",
+          "platform": "linux"
         }
       ],
       "Features": {
-        "egl": {
-          "description": "Build support for EGL platform",
-          "dependencies": [
-            "egl-registry"
-          ]
-        },
-        "gles1": {
-          "description": "Build support for OpenGL ES 1.x",
-          "dependencies": [
-            "opengl"
-          ]
-        },
-        "gles2": {
-          "description": "Build support for OpenGL ES 2.x and 3.x",
-          "dependencies": [
-            "opengl"
-          ]
-        },
-        "lavapipe": {
-          "description": "Build the lavapipe software Vulkan driver",
-          "supports": "windows & !uwp & (x64 | x86)",
+        "anv": {
+          "description": "Build the anv Vulkan driver",
+          "supports": "linux & (x64 | arm64)",
           "dependencies": [
             {
               "name": "glslang",
@@ -60810,27 +61127,204 @@
               ]
             },
             {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc"
+              ]
+            }
+          ]
+        },
+        "asahi": {
+          "description": "Build the asahi driver",
+          "supports": "linux & arm64",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc",
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "clc": {
+          "description": "Build the OpenCL C compiler for precompiling shaders",
+          "dependencies": [
+            {
               "name": "llvm",
               "default-features": false,
               "features": [
-                "enable-rtti",
-                "target-x86",
+                "clang"
+              ]
+            },
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "llvm"
+              ]
+            },
+            "spirv-llvm-translator",
+            "spirv-tools"
+          ]
+        },
+        "d3d12": {
+          "description": "Build the d3d12 gallium driver",
+          "supports": "windows",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "dozen": {
+          "description": "Build the dozen Vulkan driver",
+          "supports": "windows"
+        },
+        "egl": {
+          "description": "Build support for EGL platform",
+          "supports": "windows | linux",
+          "dependencies": [
+            "egl-registry"
+          ]
+        },
+        "freedreno": {
+          "description": "Build the freedreno gallium driver",
+          "supports": "linux & arm64",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "gbm": {
+          "description": "Build support for the GBM platform",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "egl"
+              ]
+            }
+          ]
+        },
+        "gles1": {
+          "description": "Build support for OpenGL ES 1",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            },
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "softpipe"
+              ],
+              "platform": "windows"
+            },
+            "opengl"
+          ]
+        },
+        "gles2": {
+          "description": "Build support for OpenGL ES 2 and 3",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            },
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "softpipe"
+              ],
+              "platform": "windows"
+            },
+            "opengl"
+          ]
+        },
+        "honeykrisp": {
+          "description": "Build the honeykrisp Vulkan driver",
+          "supports": "linux & arm64",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc"
+              ]
+            }
+          ]
+        },
+        "iris": {
+          "description": "Build the iris gallium driver",
+          "supports": "linux & (x64 | arm64)",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc",
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "kosmickrisp": {
+          "description": "Build the kosmickrisp Vulkan driver",
+          "supports": "osx",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc"
+              ]
+            }
+          ]
+        },
+        "lavapipe": {
+          "description": "Build the lavapipe Vulkan driver",
+          "supports": "windows | linux | osx",
+          "dependencies": [
+            {
+              "name": "glslang",
+              "host": true,
+              "features": [
                 "tools"
+              ]
+            },
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "llvm"
               ]
             }
           ]
         },
         "llvm": {
-          "description": "Build with llvmpipe",
+          "description": "Build with LLVM",
           "dependencies": [
-            {
-              "name": "glslang",
-              "host": true,
-              "features": [
-                "tools"
-              ],
-              "platform": "linux | android"
-            },
             {
               "name": "llvm",
               "default-features": false,
@@ -60859,23 +61353,217 @@
               "name": "llvm",
               "default-features": false,
               "features": [
-                "libclc"
+                "target-x86"
               ],
-              "platform": "!windows"
+              "platform": "x64 | x86"
             },
             {
               "name": "llvm",
               "default-features": false,
               "features": [
-                "target-x86"
+                "target-loongarch",
+                "target-mips",
+                "target-powerpc",
+                "target-riscv",
+                "target-systemz"
               ],
-              "platform": "x64 | x86"
+              "platform": "!(x86 | x64 | arm)"
+            }
+          ]
+        },
+        "llvmpipe": {
+          "description": "Build the llvmpipe gallium driver",
+          "supports": "windows | linux | osx",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "llvm",
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "nouveau": {
+          "description": "Build the nouveau gallium driver",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "opengl": {
+          "description": "Build support for OpenGL",
+          "supports": "windows | linux | osx",
+          "dependencies": [
+            "opengl"
+          ]
+        },
+        "panfrost": {
+          "description": "Build the panfrost gallium driver ",
+          "supports": "linux & arm",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc",
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "panvk": {
+          "description": "Build the panvk Vulkan driver",
+          "supports": "linux & arm",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "clc"
+              ]
+            }
+          ]
+        },
+        "radeonsi": {
+          "description": "Build the radeonsi gallium driver",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "radv": {
+          "description": "Build the radv Vulkan driver",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "glslang",
+              "host": true,
+              "features": [
+                "tools"
+              ]
+            }
+          ]
+        },
+        "softpipe": {
+          "description": "Build the softpipe gallium driver",
+          "supports": "windows | linux | osx",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "svga": {
+          "description": "Build the svga gallium driver",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "turnip": {
+          "description": "Build the turnip Vulkan driver",
+          "supports": "linux & arm64",
+          "dependencies": [
+            {
+              "name": "glslang",
+              "host": true,
+              "features": [
+                "tools"
+              ]
+            }
+          ]
+        },
+        "v3d": {
+          "description": "Build the v3d gallium driver",
+          "supports": "linux & arm",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "v3dv": {
+          "description": "Build the v3dv Vulkan driver",
+          "supports": "linux & arm"
+        },
+        "virgl": {
+          "description": "Build the virgl gallium driver",
+          "supports": "linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
+            }
+          ]
+        },
+        "wayland": {
+          "description": "Build support for the Wayland platform",
+          "supports": "linux",
+          "dependencies": [
+            "wayland",
+            "wayland-protocols"
+          ]
+        },
+        "x11": {
+          "description": "Build support for the X11 platform",
+          "supports": "linux | osx",
+          "dependencies": [
+            "libx11",
+            "libxcb",
+            "libxext",
+            "libxrandr",
+            "libxxf86vm",
+            "xcb-keysyms",
+            "xproto"
+          ]
+        },
+        "zink": {
+          "description": "Build the zink gallium driver",
+          "supports": "windows | linux",
+          "dependencies": [
+            {
+              "name": "mesa",
+              "default-features": false,
+              "features": [
+                "opengl"
+              ]
             }
           ]
         }
       },
-      "LastModified": "2026-11-20",
-      "LastCommit": "22375ff854079e54bef8a72c25382c18ca126e36"
+      "LastModified": "2026-12-10",
+      "LastCommit": "646d19f53fe177ba92ed0d4364fe88209dc15b82"
     },
     {
       "Name": "meschach",
@@ -61928,7 +62616,7 @@
     },
     {
       "Name": "mongo-c-driver",
-      "Version": "2.6.0",
+      "Version": "2.6.1",
       "Description": "Client library written in C for MongoDB.",
       "homepage": "https://github.com/mongodb/mongo-c-driver",
       "License": "Apache-2.0 AND BSD-1-Clause AND ISC AND Zlib AND curl",
@@ -61973,8 +62661,8 @@
           ]
         }
       },
-      "LastModified": "2026-12-02",
-      "LastCommit": "01da57ed2ceba87d84ed19ef57dce7db0abf7878"
+      "LastModified": "2026-12-10",
+      "LastCommit": "0dd40d9109fe8ba51ef830f351234549de3b6adc"
     },
     {
       "Name": "mongo-cxx-driver",
@@ -62267,7 +62955,7 @@
     },
     {
       "Name": "mpark-patterns",
-      "Version": "2019-10-03",
+      "Version": "2024-11-27",
       "Description": "MPark.Patterns is an experimental pattern matching library for C++17.",
       "homepage": "https://github.com/mpark/patterns",
       "License": "BSL-1.0",
@@ -62281,8 +62969,8 @@
           "host": true
         }
       ],
-      "LastModified": "2023-10-26",
-      "LastCommit": "eb7cb824c43ea2f722a555ba486b8ecdcbe3e6a9",
+      "LastModified": "2026-12-14",
+      "LastCommit": "f06f853f36139dd33fd57faf1d94071bc1e73d8c",
       "Features": []
     },
     {
@@ -63474,7 +64162,7 @@
     },
     {
       "Name": "nanodbc",
-      "Version": "3.0.8",
+      "Version": "3.0.9",
       "Description": "A small C++ wrapper for the native C ODBC API.",
       "homepage": "https://github.com/nanodbc/nanodbc",
       "License": "MIT",
@@ -63493,8 +64181,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-20",
-      "LastCommit": "3f20ddb70ffce87f65d7c8270d1b777bdb6c1a04",
+      "LastModified": "2026-12-11",
+      "LastCommit": "c09e6b1f06da807563f79fc27a64492779b9e96a",
       "Features": []
     },
     {
@@ -64453,6 +65141,42 @@
       "Features": []
     },
     {
+      "Name": "networkmanager-qt",
+      "Version": "6.32.0",
+      "Description": "Qt wrapper for NetworkManager DBus API",
+      "homepage": "https://invent.kde.org/frameworks/networkmanager-qt",
+      "Documentation": "https://api.kde.org/networkmanager-qt-index.html",
+      "License": "LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL",
+      "Supports": "linux",
+      "Dependencies": [
+        "ecm",
+        "networkmanager-headers",
+        {
+          "name": "qtbase",
+          "default-features": false,
+          "features": [
+            "dbus",
+            "network"
+          ]
+        },
+        {
+          "name": "qtdeclarative",
+          "default-features": false
+        },
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-11",
+      "LastCommit": "79db22a0434737f8677deeff75768f1bd947244e",
+      "Features": []
+    },
+    {
       "Name": "ng-log",
       "Version": "0.8.4",
       "Description": "C++ library for application-level logging",
@@ -65070,7 +65794,7 @@
     },
     {
       "Name": "nu-book-zxing-cpp",
-      "Version": "3.2.1",
+      "Version": "3.2.2",
       "Description": "Barcode detection and decoding library.",
       "homepage": "https://github.com/zxing-cpp/zxing-cpp",
       "License": "Apache-2.0 AND BSD-3-Clause AND LicenseRef-Hoehrmann-UTF-8",
@@ -65084,8 +65808,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-03",
-      "LastCommit": "15dc4ca2e071185ed71fea051949d336f449d5ff",
+      "LastModified": "2026-12-11",
+      "LastCommit": "6aac24832d254ead50dcd4f2e371994838a234d5",
       "Features": []
     },
     {
@@ -65659,8 +66383,7 @@
     },
     {
       "Name": "oboe",
-      "Version": "1.10.0",
-      "Port-Version": 1,
+      "Version": "1.11.2",
       "Description": "Oboe is a C++ library which makes it easy to build high-performance audio apps on Android",
       "homepage": "https://developer.android.com/games/sdk/oboe",
       "License": "Apache-2.0",
@@ -65675,8 +66398,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-09-11",
-      "LastCommit": "52d80838fb40c755b1615fbc9c7b994a33742a22",
+      "LastModified": "2026-12-14",
+      "LastCommit": "d780e70852183959b1de994f51b55ff1d211ac93",
       "Features": []
     },
     {
@@ -66265,7 +66988,7 @@
     },
     {
       "Name": "ompl",
-      "Version": "2.0.2",
+      "Version": "2.0.3",
       "Description": "The Open Motion Planning Library, consists of many state-of-the-art sampling-based motion planning algorithms",
       "homepage": "https://ompl.kavrakilab.org/",
       "License": "BSD-3-Clause",
@@ -66286,8 +67009,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-10-18",
-      "LastCommit": "a1a4724b4906f425dd103e0a54d5cbbd45b69056",
+      "LastModified": "2026-12-11",
+      "LastCommit": "42b752f078bd169f3f6231a83e3be4b90190c0b1",
       "Features": []
     },
     {
@@ -66584,7 +67307,7 @@
     },
     {
       "Name": "open62541",
-      "Version": "1.5.10",
+      "Version": "1.5.11",
       "Description": "open62541 is an open source C (C99) implementation of OPC UA licensed under the Mozilla Public License v2.0.",
       "homepage": "https://open62541.org",
       "License": "MPL-2.0 AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND MIT",
@@ -66702,8 +67425,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-30",
-      "LastCommit": "6bc879f70dc85392c12c374bd7e784f5f308594f"
+      "LastModified": "2026-12-11",
+      "LastCommit": "4b860f9d7f522a7de3b1b6a80613dff49be3ce75"
     },
     {
       "Name": "open62541pp",
@@ -69465,7 +70188,7 @@
     },
     {
       "Name": "openvino",
-      "Version": "2026.4.1",
+      "Version": "2026.5.1",
       "Maintainers": "OpenVINO Developers <openvino@intel.com>",
       "Summary": "This is a port for Open Visual Inference And Optimization toolkit for AI inference",
       "Description": [
@@ -69541,6 +70264,7 @@
         "gpu": {
           "description": "Enables GPU plugin for inference",
           "supports": "x64 & !(osx | uwp)",
+          "license": "BSD-3-Clause",
           "dependencies": [
             "level-zero",
             "opencl",
@@ -69652,8 +70376,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-06",
-      "LastCommit": "85fb4ad0e9a7cb541e5cb09c6ecbdd2a9d9e1b58"
+      "LastModified": "2026-12-11",
+      "LastCommit": "a883d1219da1209e38c5bec577673ae309788a89"
     },
     {
       "Name": "openvpn3",
@@ -70433,12 +71157,12 @@
     },
     {
       "Name": "otl",
-      "Version": "4.0.509",
+      "Version": "4.0.516",
       "Description": "Oracle, Odbc and DB2-CLI Template Library",
       "homepage": "https://otl.sourceforge.net/",
       "License": "ISC",
-      "LastModified": "2026-10-19",
-      "LastCommit": "ff7e9a503e470bb4bc162c6e4cea4ab61c51418b",
+      "LastModified": "2026-12-11",
+      "LastCommit": "87debdd7e97fc6079f9d821f80badf224c6120f0",
       "Features": []
     },
     {
@@ -73817,8 +74541,7 @@
     },
     {
       "Name": "protobuf",
-      "Version": "7.36.2",
-      "Port-Version": 1,
+      "Version": "7.37.0",
       "Description": "Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.",
       "homepage": "https://github.com/protocolbuffers/protobuf",
       "License": "BSD-3-Clause",
@@ -73850,14 +74573,16 @@
           ]
         }
       },
-      "LastModified": "2026-11-01",
-      "LastCommit": "214e3655d3430cdef077aa0589f4861579a791bb"
+      "LastModified": "2026-12-12",
+      "LastCommit": "3955a0255f37baad33e680c4887933f3f495bbcc"
     },
     {
       "Name": "protobuf-c",
       "Version": "1.5.2",
+      "Port-Version": 1,
       "Description": "This is protobuf-c, a C implementation of the Google Protocol Buffers data serialization format.",
       "homepage": "https://github.com/protobuf-c/protobuf-c",
+      "License": "BSD-2-Clause",
       "Dependencies": [
         "protobuf",
         {
@@ -73883,11 +74608,20 @@
         },
         "tools": {
           "description": "Build tools (protoc-gen-c).",
-          "supports": "!uwp"
+          "supports": "!uwp",
+          "license": "BSD-2-Clause AND BSD-3-Clause",
+          "dependencies": [
+            {
+              "name": "protobuf",
+              "features": [
+                "libprotoc"
+              ]
+            }
+          ]
         }
       },
-      "LastModified": "2025-04-08",
-      "LastCommit": "2a80e7357441c65675c3951c43a3e6e91f836410"
+      "LastModified": "2026-12-10",
+      "LastCommit": "3987534697dec314d289503dba014e878d156bb5"
     },
     {
       "Name": "protopuf",
@@ -74381,10 +75115,10 @@
     },
     {
       "Name": "python3",
-      "Version": "3.14.10",
+      "Version": "3.14.11",
       "Description": "The Python programming language",
       "homepage": "https://github.com/python/cpython",
-      "License": "Python-2.0 AND MIT",
+      "License": "Python-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0",
       "Supports": "!uwp & !mingw",
       "Dependencies": [
         {
@@ -74484,8 +75218,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-01",
-      "LastCommit": "3b7d3d72ff595f1a4180bfae6418ea874206b5f1"
+      "LastModified": "2026-12-10",
+      "LastCommit": "99a9f0731d56f898ada0e2f0eb5b3197b26b1e97"
     },
     {
       "Name": "qca",
@@ -75016,7 +75750,7 @@
     },
     {
       "Name": "qt",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "A cross-platform application and UI framework.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -75279,8 +76013,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qt-advanced-docking-system",
@@ -75315,7 +76049,7 @@
     },
     {
       "Name": "qt3d",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt 3D provides a fully configurable renderer that enables developers to quickly implement any rendering pipeline that they need.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -75425,8 +76159,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qt5",
@@ -76720,7 +77454,7 @@
     },
     {
       "Name": "qt5compat",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt 5 Core Compat module contains the Qt 5 Core APIs that were removed in Qt 6. The module facilitates the transition to Qt 6.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -76795,12 +77529,12 @@
           "description": "Supports conversions between text encodings."
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtactiveqt",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "ActiveQt",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -76826,12 +77560,12 @@
           "description": "(deprecated) No effect: Qt ActiveQt does not use QML"
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtapplicationmanager",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt component for application lifecycle management",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -76915,13 +77649,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtbase",
-      "Version": "6.12.0",
-      "Port-Version": 1,
+      "Version": "6.12.1",
       "Description": "Qt Base (Core, Gui, Widgets, Network, ...)",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77635,12 +78368,12 @@
           ]
         }
       },
-      "LastModified": "2026-12-02",
-      "LastCommit": "a8fd843b51157e24e6ced06a79ccdeb47a634527"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtcanvaspainter",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Canvas Painter provides a hardware-accelerated imperative 2D painting API on QRhi for Qt Quick and Qt Widgets.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77682,12 +78415,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtcharts",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Charts module provides a set of easy-to-use chart components. It uses the Qt Graphics View Framework to integrate charts with modern user interfaces.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77715,12 +78448,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtcoap",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt CoAP implements the client side of CoAP.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77733,13 +78466,13 @@
           ]
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtconnectivity",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Connectivity module provides access to Bluetooth and NFC hardware.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77766,13 +78499,13 @@
           "platform": "android"
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtdatavis3d",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Data Visualization module enables you to visualize data in 3D as bar, scatter, and surface graphs.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77792,13 +78525,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtdeclarative",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Declarative (Quick 2)",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77829,13 +78562,13 @@
           "platform": "android"
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtdeviceutilities",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Device Utilities provides functionality that is useful for controlling settings in embedded applications.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77854,13 +78587,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtdoc",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt documentation.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77883,13 +78616,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtgraphs",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Graphs module enables you to visualize data in 3D as bar, scatter, and surface graphs.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77926,12 +78659,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtgrpc",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt GRPC and Qt Protobuf modules together allow you to define data and messages in proto files, and then use the code generators, which generate client code allowing accessors for fields and gRPC services in the Qt framework.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77964,12 +78697,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qthttpserver",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt HTTP Server supports building HTTP server functionality into an application.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -77994,12 +78727,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtimageformats",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Image Formats add-on module provides optional support for other image file formats.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78040,12 +78773,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtinterfaceframework",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Interface Framework module provides both the tools and the core APIs, for you to implement Middleware APIs, Middleware Back ends, and Middleware Services.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78088,8 +78821,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtkeychain",
@@ -78163,7 +78896,7 @@
     },
     {
       "Name": "qtlanguageserver",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "An implementation of the Language Server Protocol.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78181,13 +78914,13 @@
           "platform": "android"
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtlocation",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Location API helps you create viable mapping solutions using the data available from some of the popular location services.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78213,13 +78946,13 @@
           ]
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtlottie",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Lottie is a family of player software for a certain json-based file format for describing 2d vector graphics animations. These files are created/exported directly from After Effects by a plugin called Bodymovin.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78250,12 +78983,12 @@
           "description": "(deprecated since Qt 6.4)"
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtmqtt",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt MQTT module provides a standard compliant implementation of the MQTT protocol specification.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78279,12 +79012,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtmultimedia",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Multimedia is an add-on module that provides a rich set of QML types and C++ classes to handle multimedia content.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78425,12 +79158,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtnetworkauth",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Network Authorization provides a set of APIs that enable Qt applications to obtain limited access to online accounts and HTTP services without exposing users' passwords.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78443,13 +79176,13 @@
           ]
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtopcua",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt OPC UA module implements a Qt API to interact with OPC UA on top of a 3rd party OPC UA stack.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78527,12 +79260,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtpositioning",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Positioning API provides positioning information via QML and C++ interfaces.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78575,12 +79308,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtquick3d",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Quick 3D provides a high-level API for creating 3D content and 3D user interfaces based on Qt Quick.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78616,12 +79349,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtquick3dphysics",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Quick 3D Physics provides a high-level API for physics simulation.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78631,13 +79364,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtquickeffectmaker",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Quick Effect Maker is a tool for creating shader effects for Qt Quick with high productivity and performance.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78663,13 +79396,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtquicktimeline",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Quick Timeline module enables keyframe-based animations and parameterization.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78680,13 +79413,13 @@
         },
         "qtdeclarative"
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtremoteobjects",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Remote Objects (QtRO) is an Inter-Process Communication (IPC) module developed for Qt. This module extends Qt's existing functionalities to enable information exchange between processes or computers, easily.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78722,12 +79455,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtscxml",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt SCXML module provides functionality to create state machines from SCXML files.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78756,12 +79489,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtsensors",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Sensors API provides access to sensor hardware via QML and C++ interfaces. The Qt Sensors API also provides a motion gesture recognition API for devices.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78790,12 +79523,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtserialbus",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Serial Bus API provides classes and functions to access the various industrial serial buses and protocols, such as CAN, ModBus, and others.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78830,12 +79563,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtserialport",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt Serial Port provides basic functionality for configuration, I/O operations, and getting and setting the control signals of the RS-232 pinouts.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78846,13 +79579,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtshadertools",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Shader Tools module is designed to provide a set of tools and utilities to work with graphics shaders.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78870,13 +79603,13 @@
           "default-features": false
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtspeech",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Speech module enables a Qt application to support accessibility features such as text-to-speech, which is useful for end-users who are visually challenged or cannot access the application for whatever reason.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78918,12 +79651,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtsvg",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt SVG provides classes for rendering and displaying SVG drawings in widgets and on other paint devices.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78950,12 +79683,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qttasktree",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt TaskTree provides a declarative way to compose and execute asynchronous tasks.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -78969,13 +79702,13 @@
           ]
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qttools",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "A collection of tools and utilities that come with the Qt framework to assist developers in the creation, management, and deployment of Qt applications.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79102,12 +79835,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qttranslations",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt translations.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79124,13 +79857,13 @@
           ]
         }
       ],
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
       "Name": "qtvirtualkeyboard",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt Virtual Keyboard project provides an input framework and reference keyboard frontend for Qt 6 on Linux Desktop/X11, Windows Desktop, and Boot2Qt targets.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79171,12 +79904,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtwayland",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "A toolbox for making Qt based Wayland compositors",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79202,12 +79935,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtwebchannel",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt WebChannel enables peer-to-peer communication between a server (QML/C++ application) and a client (HTML/JavaScript or QML application).",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79228,8 +79961,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtwebengine",
@@ -79478,7 +80211,7 @@
     },
     {
       "Name": "qtwebsockets",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "The Qt WebSockets module provides C++ and QML interfaces that enable Qt applications to act as a server that can process WebSocket requests, or a client that can consume data received from the server, or both.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79502,12 +80235,12 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "qtwebview",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Qt WebView provides a way to display web content in a QML application without necessarily including a full web browser stack by using native APIs where it makes sense.",
       "homepage": "https://www.qt.io",
       "License": null,
@@ -79545,8 +80278,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27"
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868"
     },
     {
       "Name": "quadtree",
@@ -79736,8 +80469,8 @@
     },
     {
       "Name": "quill",
-      "Version": "14.0.0",
-      "Description": "Asynchronous Low Latency C++ Logging Library",
+      "Version": "14.1.0",
+      "Description": "Easy-to-use, low-latency asynchronous C++17 logging and metrics library",
       "homepage": "https://github.com/odygrd/quill/",
       "Documentation": "https://quillcpp.readthedocs.io/en/latest/",
       "License": "MIT",
@@ -79751,8 +80484,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-01",
-      "LastCommit": "1f55dc8010d5cca020e690cd51caeb98e92d276d",
+      "LastModified": "2026-12-10",
+      "LastCommit": "ef452ad5f59c10e9b3873bc2dd9654c3dccad365",
       "Features": []
     },
     {
@@ -79885,8 +80618,7 @@
     },
     {
       "Name": "ragel",
-      "Version": "6.10",
-      "Port-Version": 7,
+      "Version": "6.11",
       "Description": "Ragel State Machine Compiler",
       "homepage": "https://www.colm.net/open-source/ragel/",
       "Dependencies": [
@@ -79899,8 +80631,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-01-07",
-      "LastCommit": "3b7fd0f8d6416ed529822396b4ac9d7bffc68ebf",
+      "LastModified": "2026-12-15",
+      "LastCommit": "ed9af184e954dfc05f665dc2ae54017650bb4a4c",
       "Features": []
     },
     {
@@ -80046,7 +80778,7 @@
     },
     {
       "Name": "rapidfuzz-cpp",
-      "Version": "3.3.5",
+      "Version": "3.4.0",
       "Description": "Rapid fuzzy string matching library for C++ using the Levenshtein Distance.",
       "homepage": "https://github.com/maxbachmann/rapidfuzz-cpp",
       "License": "MIT",
@@ -80060,8 +80792,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-01",
-      "LastCommit": "8589b234b192c1cd932a223b5e03c014d581d5e2",
+      "LastModified": "2026-12-10",
+      "LastCommit": "675c57d6447dda0e26ee7ab88e22b92b2cd96782",
       "Features": []
     },
     {
@@ -80158,13 +80890,33 @@
       "Features": []
     },
     {
+      "Name": "raw-pdb",
+      "Version": "2026-06-24",
+      "Description": "A C++11 library for reading Microsoft Program DataBase (PDB) files.",
+      "homepage": "https://github.com/MolecularMatters/raw_pdb",
+      "License": "BSD-2-Clause",
+      "Dependencies": [
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-10",
+      "LastCommit": "d5981b8951620e98775fa82a2e82bd76baff5eee",
+      "Features": []
+    },
+    {
       "Name": "raygui",
-      "Version": "4.0",
+      "Version": "5.0",
       "Description": "A simple and easy-to-use immediate-mode gui library",
       "homepage": "https://github.com/raysan5/raylib",
       "License": "Zlib",
-      "LastModified": "2023-09-27",
-      "LastCommit": "8e80bc267541b7b4886cd07816dd95f680a2a0f5",
+      "LastModified": "2026-12-14",
+      "LastCommit": "9dfcf0f26387c9daa9752731671593a3fa5c773e",
       "Features": []
     },
     {
@@ -80323,9 +81075,9 @@
     },
     {
       "Name": "reactiveplusplus",
-      "Version": "2.2.3",
+      "Version": "2.2.4",
       "Description": "ReactivePlusPlus is reactive programming library for C++ language",
-      "homepage": "https://github.com/victimsnino/ReactivePlusPlus",
+      "homepage": "https://github.com/AlexInLog/ReactivePlusPlus",
       "License": "BSL-1.0",
       "Dependencies": [
         {
@@ -80337,8 +81089,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-02-18",
-      "LastCommit": "8a6a2792eee2e758e5472fdd08dd8ddf80d09e7d",
+      "LastModified": "2026-12-09",
+      "LastCommit": "84a338c9a4265d70c928768872debd8813fce544",
       "Features": []
     },
     {
@@ -81146,8 +81898,8 @@
     },
     {
       "Name": "restinio",
-      "Version": "0.7.9.1",
-      "Description": "A header-only C++14 library that gives you an embedded HTTP/Websocket server targeted primarily for asynchronous processing of HTTP-requests.",
+      "Version": "0.7.10",
+      "Description": "A header-only C++17 library that gives you an embedded HTTP/Websocket server targeted primarily for asynchronous processing of HTTP-requests.",
       "homepage": "https://github.com/Stiffstream/restinio",
       "License": "BSD-3-Clause",
       "Dependencies": [
@@ -81164,8 +81916,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-04-02",
-      "LastCommit": "d5462800eb2cda3d06f9edf50893f570355570d9",
+      "LastModified": "2026-12-15",
+      "LastCommit": "956e6ac79caacdd1cab1ed45ddd7669b5bf63412",
       "Features": []
     },
     {
@@ -81255,7 +82007,7 @@
     },
     {
       "Name": "rhash",
-      "Version": "1.4.6",
+      "Version": "1.4.7",
       "Description": "C library for computing a wide variety of hash sums",
       "homepage": "https://github.com/rhash/RHash",
       "License": "0BSD",
@@ -81270,8 +82022,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-03-20",
-      "LastCommit": "b472291f295551b7127359ea38fdd2ca092f6f1b",
+      "LastModified": "2026-12-14",
+      "LastCommit": "316d5edc8256b161c70c430eeef57d98e9007651",
       "Features": []
     },
     {
@@ -81340,13 +82092,17 @@
     },
     {
       "Name": "rioki-glow",
-      "Version": "0.2.1",
-      "Port-Version": 1,
+      "Version": "0.3.2",
       "Description": "OpenGL Object Wrapper",
       "homepage": "https://github.com/rioki/glow",
       "License": "MIT",
       "Dependencies": [
-        "glew",
+        {
+          "name": "glad",
+          "features": [
+            "gl-api-46"
+          ]
+        },
         "glm",
         {
           "name": "vcpkg-cmake",
@@ -81357,8 +82113,8 @@
           "host": true
         }
       ],
-      "LastModified": "2025-09-24",
-      "LastCommit": "2626652f01caffa87a42f354d6fc43552ebd8db2",
+      "LastModified": "2026-12-08",
+      "LastCommit": "94925a40b8eefc2a337321d7816d13fc35f2a6e6",
       "Features": []
     },
     {
@@ -81896,12 +82652,22 @@
     },
     {
       "Name": "rsig",
-      "Version": "0.2.1",
+      "Version": "0.3.0",
       "Description": "rioki's signal library",
       "homepage": "https://github.com/rioki/rsig",
       "License": "MIT",
-      "LastModified": "2026-05-21",
-      "LastCommit": "ad438e6165462e82b5b12abbe948ace7393c5316",
+      "Dependencies": [
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-14",
+      "LastCommit": "f8e29a76cee52687a6767a62e562ef0cf897daa9",
       "Features": []
     },
     {
@@ -82554,6 +83320,7 @@
     {
       "Name": "s2geometry",
       "Version": "0.13.1",
+      "Port-Version": 1,
       "Description": "S2 is a library for spherical geometry that aims to have the same robustness, flexibility, and performance as the very best planar geometry libraries.",
       "homepage": "https://s2geometry.io",
       "License": "Apache-2.0",
@@ -82569,13 +83336,13 @@
           "host": true
         }
       ],
-      "LastModified": "2025-12-04",
-      "LastCommit": "580d480f750618f8affeb77abbb956e6eeaee0ce",
+      "LastModified": "2026-12-14",
+      "LastCommit": "67c4de7a270c8dc05a229895c7d04b7e7838ec9f",
       "Features": []
     },
     {
       "Name": "s2n",
-      "Version": "1.7.15",
+      "Version": "1.7.16",
       "Description": "C99 implementation of the TLS/SSL protocols.",
       "homepage": "https://github.com/aws/s2n-tls",
       "License": "Apache-2.0",
@@ -82596,8 +83363,8 @@
           "description": "Build and run the tests"
         }
       },
-      "LastModified": "2026-12-07",
-      "LastCommit": "d72bcc4ed075d443756da6303daf03d7dbbb2912"
+      "LastModified": "2026-12-14",
+      "LastCommit": "d8b52263a2bd888a997692f4f4d4cd44af71ad85"
     },
     {
       "Name": "safeint",
@@ -83132,9 +83899,10 @@
     },
     {
       "Name": "scintilla",
-      "Version": "5.6.7",
+      "Version": "5.6.9",
       "Description": "A free source code editing component for Win32, GTK+, and OS X",
-      "homepage": "https://www.scintilla.org/",
+      "homepage": "https://www.scintilla.org",
+      "License": "HPND",
       "Supports": "windows & !uwp & !mingw",
       "Dependencies": [
         {
@@ -83143,22 +83911,23 @@
           "platform": "windows"
         }
       ],
-      "LastModified": "2026-10-16",
-      "LastCommit": "d68ef4ca5b0036a2f7e4f96fa9af96f01c3472b3",
+      "LastModified": "2026-12-15",
+      "LastCommit": "e669d50574d8abd30992cd51aa67cdab975cc943",
       "Features": []
     },
     {
       "Name": "scinumtools3",
-      "Version": "0.9.1",
-      "Port-Version": 1,
+      "Version": "0.12.0",
       "Description": "SciNumTools3: C++ toolkit for unit-aware scientific computation with runtime expressions and validated parameters.",
       "homepage": "https://github.com/scinumtools/snt3",
-      "License": "MIT",
+      "License": null,
       "Dependencies": [
+        "curl",
         {
           "name": "hdf5",
           "default-features": false
         },
+        "nlohmann-json",
         {
           "name": "vcpkg-cmake",
           "host": true
@@ -83169,6 +83938,15 @@
         }
       ],
       "Features": {
+        "mcp": {
+          "description": "Enable the snt mcp Model Context Protocol server",
+          "dependencies": [
+            {
+              "name": "cpp-httplib",
+              "default-features": false
+            }
+          ]
+        },
         "report": {
           "description": "Enable DIP report generation and the snt report command"
         },
@@ -83197,8 +83975,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-21",
-      "LastCommit": "11121428426dfd091ed52a01288b98d79da71671"
+      "LastModified": "2026-12-10",
+      "LastCommit": "073bab5797dc022fbf13afb6293053b541f68afb"
     },
     {
       "Name": "sciplot",
@@ -84390,7 +85168,7 @@
     },
     {
       "Name": "sdl3pp",
-      "Version": "0.11.5",
+      "Version": "0.12.0",
       "Description": "A C++ wrapper for SDL3",
       "homepage": "https://github.com/talesm/SDL3pp",
       "License": "Zlib",
@@ -84429,8 +85207,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-27",
-      "LastCommit": "7e1808c77f923d1976d07e3b1a2a663157ed0aa6"
+      "LastModified": "2026-12-09",
+      "LastCommit": "7eb5d936cc4f937b5cfd21b503a88b881015afe1"
     },
     {
       "Name": "seacas",
@@ -84702,9 +85480,9 @@
     },
     {
       "Name": "sentry-native",
-      "Version": "0.17.7",
+      "Version": "0.17.8",
       "Description": "Sentry SDK for C, C++ and native applications.",
-      "homepage": "https://sentry.io/",
+      "homepage": "https://sentry.io",
       "License": "MIT AND Apache-2.0 AND BSD-3-Clause AND ICU",
       "Supports": "!uwp",
       "Dependencies": [
@@ -84791,8 +85569,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-30",
-      "LastCommit": "f116e96adc14724101579838bd227b6ebb766d4a"
+      "LastModified": "2026-12-11",
+      "LastCommit": "711c5c79f2a67c1de8f67b2efa8306b44566c4be"
     },
     {
       "Name": "septag-dmon",
@@ -85100,7 +85878,7 @@
     },
     {
       "Name": "shader-slang",
-      "Version": "2026.23.1",
+      "Version": "2026.24",
       "Description": "Slang is a shading language that makes it easier to build and maintain large shader codebases in a modular and extensible fashion, while also maintaining the highest possible performance on modern GPUs and graphics APIs. Slang is based on years of collaboration between researchers at NVIDIA, Carnegie Mellon University, and Stanford.",
       "homepage": "https://github.com/shader-slang/slang",
       "License": null,
@@ -85111,8 +85889,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-03",
-      "LastCommit": "52f4380f6eb978360e7f8952e2e68e7c760dd245",
+      "LastModified": "2026-12-11",
+      "LastCommit": "6308d9509d5ed9ede95ffcecd327c79b4c10ecb1",
       "Features": []
     },
     {
@@ -85231,10 +86009,10 @@
     },
     {
       "Name": "sheenbidi",
-      "Version": "3.0.0",
+      "Version": "3.1.0",
       "Description": "SheenBidi is a lightweight, fast and stable implementation of the Unicode Bidirectional Algorithm.",
       "homepage": "https://github.com/Tehreer/SheenBidi",
-      "License": "Apache-2.0",
+      "License": "Apache-2.0 AND Unicode-3.0",
       "Dependencies": [
         {
           "name": "vcpkg-cmake",
@@ -85250,8 +86028,8 @@
           "description": "Enable the experimental text editing and analysis API"
         }
       },
-      "LastModified": "2026-02-09",
-      "LastCommit": "78b7c910015e9c9d61c47d054cab5d41934e4e28"
+      "LastModified": "2026-12-08",
+      "LastCommit": "de644962a3e53abe74e326399e89fe215464db03"
     },
     {
       "Name": "shiftmedia-libgcrypt",
@@ -85329,6 +86107,16 @@
       "License": "MIT",
       "LastModified": "2026-10-26",
       "LastCommit": "1d52536b959a6df283e474c8509c1c24ba7e02b7",
+      "Features": []
+    },
+    {
+      "Name": "signalsmith-linear",
+      "Version": "0.6.6",
+      "Description": "Signalsmith Audio's C++ linear algebra and FFT support library",
+      "homepage": "https://github.com/Signalsmith-Audio/linear",
+      "License": "MIT",
+      "LastModified": "2026-12-08",
+      "LastCommit": "318bd89f2bf1070aa57e74d48aba24c0c0c29996",
       "Features": []
     },
     {
@@ -85665,7 +86453,7 @@
     },
     {
       "Name": "simdjson",
-      "Version": "5.4.0",
+      "Version": "5.4.1",
       "Description": "An extremely fast JSON library that can parse gigabytes of JSON per second",
       "homepage": "https://simdjson.org",
       "License": "(Apache-2.0 OR MIT) AND BSL-1.0 AND BSD-3-Clause",
@@ -85699,8 +86487,8 @@
           "description": "Enable UTF-8 validation"
         }
       },
-      "LastModified": "2026-12-07",
-      "LastCommit": "4fe713f1689c21b4325a4c1127f697dcecdce345"
+      "LastModified": "2026-12-11",
+      "LastCommit": "dc0f219e397cea305777b0f86782fbcdb7ac8850"
     },
     {
       "Name": "simdutf",
@@ -86564,7 +87352,7 @@
     },
     {
       "Name": "slickquant-alpaca-cpp",
-      "Version": "0.2.0",
+      "Version": "0.3.3",
       "Description": "C++20 SDK for the Alpaca Trading, Market Data and streaming APIs",
       "homepage": "https://github.com/SlickQuant/alpaca-cpp",
       "License": "MIT",
@@ -86574,7 +87362,7 @@
         "openssl",
         {
           "name": "slick-net",
-          "version>=": "4.1.1"
+          "version>=": "4.3.1"
         },
         {
           "name": "vcpkg-cmake",
@@ -86593,12 +87381,12 @@
           ]
         }
       },
-      "LastModified": "2026-10-22",
-      "LastCommit": "bd70632b798b09c607137db625beab1f30530fb8"
+      "LastModified": "2026-12-14",
+      "LastCommit": "c39b22bc74a36dae0ef11bca5469568f638a789b"
     },
     {
       "Name": "slickquant-hyperliquid-cpp",
-      "Version": "0.4.2",
+      "Version": "0.5.0",
       "Description": "SDK for Hyperliquid API trading with C++",
       "homepage": "https://github.com/SlickQuant/hyperliquid-cpp",
       "License": "MIT",
@@ -86614,7 +87402,7 @@
         },
         {
           "name": "slick-net",
-          "version>=": "4.1.1"
+          "version>=": "4.3.1"
         },
         {
           "name": "vcpkg-cmake",
@@ -86626,8 +87414,8 @@
         },
         "zlib"
       ],
-      "LastModified": "2026-10-26",
-      "LastCommit": "a45a4421268773aafef6b083d839028e20f6f3c1",
+      "LastModified": "2026-12-11",
+      "LastCommit": "8164bf29f679ce5a5622d8dc266b2ce53c9520d1",
       "Features": []
     },
     {
@@ -86932,7 +87720,7 @@
     },
     {
       "Name": "soapysdr",
-      "Version": "0.8.1",
+      "Version": "0.9.0",
       "Description": "Vendor and platform neutral SDR interface library.",
       "homepage": "https://github.com/pothosware/SoapySDR/wiki",
       "License": "BSL-1.0",
@@ -86947,13 +87735,13 @@
           "host": true
         }
       ],
-      "LastModified": "2024-07-09",
-      "LastCommit": "775f1cd0924ab98b864ea7ed62d48379f6faeae7",
+      "LastModified": "2026-12-14",
+      "LastCommit": "773a86e49d7871ac9fecb13203558f6ab02161e5",
       "Features": []
     },
     {
       "Name": "sobjectizer",
-      "Version": "5.8.7",
+      "Version": "5.8.7.1",
       "Description": "SObjectizer is a C++ in-process message dispatching framework with implementation of Actor Model, Publish-Subscribe Model and CSP-like channels.",
       "homepage": "https://github.com/Stiffstream/sobjectizer",
       "License": "BSD-3-Clause",
@@ -86967,8 +87755,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-03",
-      "LastCommit": "259647f0608545963fa235c5829cfd4db3d28acf",
+      "LastModified": "2026-12-10",
+      "LastCommit": "1c9334850ee12112308914b9e990234627b4a2ec",
       "Features": []
     },
     {
@@ -87675,7 +88463,7 @@
     },
     {
       "Name": "spglib",
-      "Version": "2.7.0",
+      "Version": "2.8.0",
       "Description": "C library for finding and handling crystal symmetries",
       "homepage": "https://spglib.readthedocs.io/en/latest/",
       "License": "BSD-3-Clause",
@@ -87689,8 +88477,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-05-27",
-      "LastCommit": "edc8d645cce5aa152b16bf05f90d6954b20d1e87",
+      "LastModified": "2026-12-11",
+      "LastCommit": "8296836c4ca356d255a9ce35722c53a9b28e3c71",
       "Features": []
     },
     {
@@ -88222,7 +89010,7 @@
     },
     {
       "Name": "sqlite3",
-      "Version": "3.54.1",
+      "Version": "3.55.0",
       "Description": "SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.",
       "homepage": "https://sqlite.org",
       "License": "blessing",
@@ -88309,8 +89097,8 @@
           ]
         }
       },
-      "LastModified": "2026-10-20",
-      "LastCommit": "2016b657d396495d7365498c106d305b4463ea02"
+      "LastModified": "2026-12-08",
+      "LastCommit": "5cad5d02c2d9e42995c440b56e9a99a9e164fe05"
     },
     {
       "Name": "sqlitecpp",
@@ -90015,6 +90803,26 @@
       "License": "MIT",
       "LastModified": "2025-10-17",
       "LastCommit": "65c79bad4ddf3e105601218bfebe8c0c994def56",
+      "Features": []
+    },
+    {
+      "Name": "svector",
+      "Version": "1.4.0",
+      "Description": "Compact SVO optimized vector for C++17 or higher",
+      "homepage": "https://github.com/martinus/svector",
+      "License": "MIT",
+      "Dependencies": [
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-11",
+      "LastCommit": "4a69b16c872362bec1e562caa0f2e512107be89d",
       "Features": []
     },
     {
@@ -92521,7 +93329,7 @@
     },
     {
       "Name": "tree-sitter",
-      "Version": "0.27.2",
+      "Version": "0.27.3",
       "Description": "An incremental parsing system for programming tools.",
       "homepage": "https://tree-sitter.github.io/tree-sitter/",
       "License": "MIT AND Unicode-DFS-2016",
@@ -92535,8 +93343,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-11-09",
-      "LastCommit": "6cfce2f0d238d3b4b0ee0e0e922ae4fa3ed94aa6",
+      "LastModified": "2026-12-14",
+      "LastCommit": "4c0906676b5a30503c105888bf99b75f00f6fda8",
       "Features": []
     },
     {
@@ -93352,7 +94160,7 @@
     },
     {
       "Name": "unrar",
-      "Version": "7.3.2",
+      "Version": "7.3.3",
       "Description": "rarlab's unrar library",
       "homepage": "https://www.rarlab.com",
       "License": null,
@@ -93364,8 +94172,8 @@
           "platform": "windows"
         }
       ],
-      "LastModified": "2026-10-28",
-      "LastCommit": "8ba6631e187a953a9df9489770b26caa0674332a",
+      "LastModified": "2026-12-14",
+      "LastCommit": "c1d85aa7c3fba292e522e4854b4d57fe1155686e",
       "Features": []
     },
     {
@@ -94123,7 +94931,7 @@
     },
     {
       "Name": "vcpkg-cmake-get-vars",
-      "Version": "2025-05-29",
+      "Version": "2026-12-07",
       "Documentation": "https://vcpkg.io/en/docs/README.html",
       "License": "MIT",
       "Dependencies": [
@@ -94132,8 +94940,8 @@
           "host": true
         }
       ],
-      "LastModified": "2025-06-09",
-      "LastCommit": "a6149c39c5474bcf72820f4ac5aab615798a596b",
+      "LastModified": "2026-12-08",
+      "LastCommit": "c424a39c3297a88fd83c6c797fcc3be932afed2a",
       "Features": []
     },
     {
@@ -94185,7 +94993,7 @@
     },
     {
       "Name": "vcpkg-make",
-      "Version": "2026-11-27",
+      "Version": "2026-12-07",
       "Documentation": "https://learn.microsoft.com/vcpkg/maintainers/functions/vcpkg_make_configure",
       "License": null,
       "Supports": "native",
@@ -94195,8 +95003,8 @@
           "host": true
         }
       ],
-      "LastModified": "2026-12-07",
-      "LastCommit": "5d8b9ba7eea5c283924332392af1a6b2194172d4",
+      "LastModified": "2026-12-09",
+      "LastCommit": "90d4508f74fa2bb5b5bd398c577d0cd647c87ff6",
       "Features": []
     },
     {
@@ -94262,13 +95070,13 @@
     },
     {
       "Name": "vcpkg-qt-android-gradle",
-      "Version": "6.12.0",
+      "Version": "6.12.1",
       "Description": "Gradle distribution and Android Gradle Plugin artifacts required to build the Java parts of Qt for Android without network access.",
       "homepage": "https://doc.qt.io/qt-6/android-building.html",
       "License": null,
       "Supports": "native",
-      "LastModified": "2026-11-26",
-      "LastCommit": "9fa95bf687fa6ae7f2da0673a8067e5fc1515c27",
+      "LastModified": "2026-12-12",
+      "LastCommit": "fcc4cf956b3f4f1064e562dedfec708ab0cb6868",
       "Features": []
     },
     {
@@ -94960,8 +95768,7 @@
     },
     {
       "Name": "vsg",
-      "Version": "1.1.15",
-      "Port-Version": 1,
+      "Version": "1.1.18",
       "Description": "A modern, cross platform, high performance scene graph library built upon Vulkan.",
       "homepage": "http://www.vulkanscenegraph.org/",
       "License": "MIT",
@@ -95010,13 +95817,12 @@
           ]
         }
       },
-      "LastModified": "2026-07-28",
-      "LastCommit": "13089abb1790559b60119758e7aebf9019d69a51"
+      "LastModified": "2026-12-09",
+      "LastCommit": "a094c51b66b8cda6dacab17512cd075f9bbc8b89"
     },
     {
       "Name": "vsgimgui",
-      "Version": "0.7.0",
-      "Port-Version": 1,
+      "Version": "0.10.0",
       "Description": "Library that integrates VulkanSceneGraph with Dear ImGui & ImPlot.",
       "homepage": "https://github.com/vsg-dev/vsgImGui",
       "License": "MIT",
@@ -95025,9 +95831,13 @@
           "name": "imgui",
           "features": [
             "vulkan-binding"
-          ]
+          ],
+          "version>=": "1.93.1"
         },
-        "implot",
+        {
+          "name": "implot",
+          "version>=": "1.1"
+        },
         {
           "name": "vcpkg-cmake",
           "host": true
@@ -95036,10 +95846,13 @@
           "name": "vcpkg-cmake-config",
           "host": true
         },
-        "vsg"
+        {
+          "name": "vsg",
+          "version>=": "1.1.13"
+        }
       ],
-      "LastModified": "2026-03-13",
-      "LastCommit": "a44707152fabbedcf1c17fe80d7bfb7d9370d8d5",
+      "LastModified": "2026-12-10",
+      "LastCommit": "392104581496c1c7017466656d15120091226a37",
       "Features": []
     },
     {
@@ -95095,11 +95908,12 @@
     },
     {
       "Name": "vsgxchange",
-      "Version": "1.1.13",
+      "Version": "1.1.15",
       "Description": "Utility library for converting 3rd party images, models and fonts formats to/from VulkanSceneGraph.",
       "homepage": "https://github.com/vsg-dev/vsgXchange",
       "License": "MIT",
       "Dependencies": [
+        "stb",
         {
           "name": "vcpkg-cmake",
           "host": true
@@ -95108,7 +95922,10 @@
           "name": "vcpkg-cmake-config",
           "host": true
         },
-        "vsg"
+        {
+          "name": "vsg",
+          "version>=": "1.1.18"
+        }
       ],
       "Features": {
         "assimp": {
@@ -95155,6 +95972,15 @@
             }
           ]
         },
+        "meshoptimizer": {
+          "description": "Enable mesh optimization with meshoptimizer",
+          "dependencies": [
+            {
+              "name": "meshoptimizer",
+              "version>=": "1.2"
+            }
+          ]
+        },
         "openexr": {
           "description": "Enable support for reading EXR files as vsg::Data",
           "dependencies": [
@@ -95162,8 +95988,8 @@
           ]
         }
       },
-      "LastModified": "2026-05-15",
-      "LastCommit": "758bb068e8fa1d209de54dac59b7eaafd2c9e1b2"
+      "LastModified": "2026-12-10",
+      "LastCommit": "da8a7c7257170dba02802f35b7174d5b79aac41c"
     },
     {
       "Name": "vst3sdk",
@@ -97104,7 +97930,7 @@
     },
     {
       "Name": "wt",
-      "Version": "4.13.4",
+      "Version": "4.15.1",
       "Description": "Wt is a C++ library for developing web applications",
       "homepage": "https://github.com/emweb/wt",
       "License": "GPL-2.0-only AND MIT AND (BSL-1.0 OR MIT)",
@@ -97218,8 +98044,8 @@
           ]
         }
       },
-      "LastModified": "2026-08-11",
-      "LastCommit": "391dd26fda6e6a2628bc09f200f9aad014adefc5"
+      "LastModified": "2026-12-09",
+      "LastCommit": "f188f2420970e0f743f961c55a2c56729add59fc"
     },
     {
       "Name": "wtl",
@@ -97619,6 +98445,27 @@
       "Features": []
     },
     {
+      "Name": "xbuffer",
+      "Version": "2.1.1",
+      "Description": "C++ structs, strings, vectors and maps in one relocatable buffer: change the data in place, send the bytes, and the receiver validates and changes them directly. No serialization, no IDL.",
+      "homepage": "https://github.com/ximicpp/XBuffer",
+      "License": "MIT",
+      "Supports": "!uwp & !emscripten & !wasm32 & !freebsd & !openbsd & !(x86 & (android | linux))",
+      "Dependencies": [
+        {
+          "name": "vcpkg-cmake",
+          "host": true
+        },
+        {
+          "name": "vcpkg-cmake-config",
+          "host": true
+        }
+      ],
+      "LastModified": "2026-12-15",
+      "LastCommit": "7c0c7571ff65d15d1fadcf48f151a468a37c00fd",
+      "Features": []
+    },
+    {
       "Name": "xbyak",
       "Version": "7.28",
       "Description": "Xbyak is a JIT assembler for x86(IA-32)/x64(AMD64, x86-64).",
@@ -97907,8 +98754,7 @@
     },
     {
       "Name": "xlnt",
-      "Version": "1.6.1",
-      "Port-Version": 1,
+      "Version": "1.7.0",
       "Description": "Cross-platform user-friendly xlsx (Microsoft Excel®) library for C++11 (and above)",
       "homepage": "https://github.com/xlnt-community/xlnt",
       "Documentation": "https://xlnt-community.gitbook.io/xlnt",
@@ -97927,13 +98773,13 @@
           "host": true
         }
       ],
-      "LastModified": "2026-01-19",
-      "LastCommit": "4edc03cd6a798692f6de0919a2dd2a5f104d7a07",
+      "LastModified": "2026-12-10",
+      "LastCommit": "c36b16e186507d561b18f6034d98639ec123cfda",
       "Features": []
     },
     {
       "Name": "xlsxio",
-      "Version": "0.2.37",
+      "Version": "0.2.38",
       "Description": "Cross-platform C library for reading values from and writing values to .xlsx files",
       "homepage": "https://github.com/brechtsanders/xlsxio",
       "License": "MIT",
@@ -97954,13 +98800,14 @@
           "host": true
         }
       ],
-      "LastModified": "2026-09-26",
-      "LastCommit": "9e2895bf6afb246396d85232ba70fcfa1fa67ba1",
+      "LastModified": "2026-12-11",
+      "LastCommit": "c0d72b7b4c69035a6ef730aceab2c0fa5456ff0a",
       "Features": []
     },
     {
       "Name": "xmlsec",
       "Version": "1.3.13",
+      "Port-Version": 1,
       "Description": "XML Security Library is a C library based on LibXML2. The library supports major XML security standards.",
       "homepage": "https://www.aleksey.com/xmlsec/",
       "License": "X11 AND MPL-1.1",
@@ -97995,8 +98842,8 @@
           ]
         }
       },
-      "LastModified": "2026-11-03",
-      "LastCommit": "cf316ba0443d2b06c0bf150f395fc70a0e5da532"
+      "LastModified": "2026-12-08",
+      "LastCommit": "a853ca27e723b3bbcba999512ba00b5385b6b66a"
     },
     {
       "Name": "xnnpack",
@@ -99336,12 +100183,12 @@
     },
     {
       "Name": "zpp-bits",
-      "Version": "4.7.6",
+      "Version": "4.7.7",
       "Description": "A lightweight C++20 serialization and RPC library",
       "homepage": "https://github.com/eyalz800/zpp_bits",
       "License": "MIT",
-      "LastModified": "2026-08-12",
-      "LastCommit": "924d6499ae178767356daf56f11c684ca294ff49",
+      "LastModified": "2026-12-09",
+      "LastCommit": "2e873fa0a7685804126a8de40866dc8643f5a4aa",
       "Features": []
     },
     {
