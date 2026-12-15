@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     scinumtools3
-                    <span class="package-version">0.9.1#1</span>
+                    <span class="package-version">0.12.0</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -136,10 +136,26 @@
             <div id="dependencies-content" class="tab-content active">
                 <h2 class="active-header">Dependencies</h2>
                 <div class="card-container">
+                    <a href="curl.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">curl<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
                     <a href="hdf5.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">hdf5<i class="dep-version-min"></i></div>
                             <div class="dep-no-default-feat">default features: <i class="disabled">disabled</i></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="nlohmann-json.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">nlohmann-json<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
                             <div class="dep-platform"></div>
                             <div class="dep-host"></div>
                         </div>
@@ -171,6 +187,22 @@
             <div id="features-content" class="tab-content">
                 <h2 class="active-header">Features</h2>
                 <div class="card-container">
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">mcp - <i class="feature-description">Enable the snt mcp Model Context Protocol server</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/cpp-httplib.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">cpp-httplib</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
                     <div class="feature-card">
                         <div class="section-one">
                             <div class="feature-name">report - <i class="feature-description">Enable DIP report generation and the snt report command</i></div>
@@ -221,6 +253,7 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">0.12.0#0</li>
                     <li class="badge badge-primary">0.9.1#1</li>
                     <li class="badge badge-primary">0.9.1#0</li>
                     <li class="badge badge-primary">0.8.0#0</li>
@@ -231,17 +264,19 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/11121428426dfd091ed52a01288b98d79da71671/ports/scinumtools3/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/11121428426dfd091ed52a01288b98d79da71671/ports/scinumtools3/use-vcpkg-imgui-glfw.patch" target="_blank">use-vcpkg-imgui-glfw.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/11121428426dfd091ed52a01288b98d79da71671/ports/scinumtools3/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/073bab5797dc022fbf13afb6293053b541f68afb/ports/scinumtools3/fix-cross-completions.patch" target="_blank">fix-cross-completions.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/073bab5797dc022fbf13afb6293053b541f68afb/ports/scinumtools3/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/073bab5797dc022fbf13afb6293053b541f68afb/ports/scinumtools3/use-vcpkg-imgui-glfw.patch" target="_blank">use-vcpkg-imgui-glfw.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/073bab5797dc022fbf13afb6293053b541f68afb/ports/scinumtools3/use-vcpkg-nlohmann-json.patch" target="_blank">use-vcpkg-nlohmann-json.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/073bab5797dc022fbf13afb6293053b541f68afb/ports/scinumtools3/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> MIT</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-10-21</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-10</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>

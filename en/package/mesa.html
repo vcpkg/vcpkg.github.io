@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     mesa
-                    <span class="package-version">26.3.1</span>
+                    <span class="package-version">26.3.2</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -144,20 +144,20 @@
                             <div class="dep-host"></div>
                         </div>
                     </a>
-                    <a href="llvm.html" class="dependency-card">
+                    <a href="elfutils.html" class="dependency-card">
                         <div class="section-one">
-                            <div class="dep-name">llvm<i class="dep-version-min"></i></div>
-                            <div class="dep-no-default-feat">default features: <i class="disabled">disabled</i></div>
-                            <div class="dep-platform">platform: windows</div>
+                            <div class="dep-name">elfutils<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform">platform: linux</div>
                             <div class="dep-host"></div>
                         </div>
-                        <div class="section-two">
-                            <div class="dep-features">
-                                <div class="dep-features-title">Features</div>
-                                <div class="dep-features-preview">
-                                enable-rtti, target-x86, tools
-                                </div>
-                            </div>
+                    </a>
+                    <a href="expat.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">expat<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform">platform: linux</div>
+                            <div class="dep-host"></div>
                         </div>
                     </a>
                     <a href="vcpkg-get-python-packages.html" class="dependency-card">
@@ -197,12 +197,123 @@
             <div id="used-by-content" class="tab-content">
                 <h2 class="active-header">Used By</h2>
                 <div class="card-container">
-                    <div class="dependency-card">Not used by any other package</div>
+                    <a href="mesa.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">mesa</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                anv, asahi, clc, d3d12, freedreno, gbm, gles1, gles1, gles2, gles2, honeykrisp, iris, kosmickrisp, lavapipe, llvmpipe, nouveau, panfrost, panvk, radeonsi, softpipe, svga, v3d, virgl, zink
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                 </div>
             </div>
             <div id="features-content" class="tab-content">
                 <h2 class="active-header">Features</h2>
                 <div class="card-container">
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">anv - <i class="feature-description">Build the anv Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/glslang.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">glslang</div>
+                                <div class="feature-dep-feature">features: [tools]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">asahi - <i class="feature-description">Build the asahi driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc, opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">clc - <i class="feature-description">Build the OpenCL C compiler for precompiling shaders</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/llvm.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">llvm</div>
+                                <div class="feature-dep-feature">features: [clang]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [llvm]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/spirv-llvm-translator.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">spirv-llvm-translator</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/spirv-tools.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">spirv-tools</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">d3d12 - <i class="feature-description">Build the d3d12 gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">dozen - <i class="feature-description">Build the dozen Vulkan driver</i></div>
+                        </div>
+                    </div>
                     <div class="feature-card">
                         <div class="section-one">
                             <div class="feature-name">egl - <i class="feature-description">Build support for EGL platform</i></div>
@@ -221,54 +332,14 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">gles1 - <i class="feature-description">Build support for OpenGL ES 1.x</i></div>
+                            <div class="feature-name">freedreno - <i class="feature-description">Build the freedreno gallium driver</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/opengl.html">
+                            <a href="/en/package/mesa.html">
                             <div class="feature-dep-card">
-                                <div class="feature-dep-name">opengl</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">gles2 - <i class="feature-description">Build support for OpenGL ES 2.x and 3.x</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/opengl.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">opengl</div>
-                                <div class="feature-dep-feature"></div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="feature-card">
-                        <div class="section-one">
-                            <div class="feature-name">lavapipe - <i class="feature-description">Build the lavapipe software Vulkan driver</i></div>
-                        </div>
-                        <div class="section-two">
-                            <div class="dependency-title">Dependencies</div>
-                            <a href="/en/package/glslang.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">glslang</div>
-                                <div class="feature-dep-feature">features: [tools]</div>
-                                <div class="feature-dep-platform"></div>
-                                <div class="feature-dep-no-default"></div>
-                            </div>
-                            </a>
-                            <a href="/en/package/llvm.html">
-                            <div class="feature-dep-card">
-                                <div class="feature-dep-name">llvm</div>
-                                <div class="feature-dep-feature">features: [enable-rtti, target-x86, tools]</div>
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
                                 <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
@@ -277,7 +348,135 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
-                            <div class="feature-name">llvm - <i class="feature-description">Build with llvmpipe</i></div>
+                            <div class="feature-name">gbm - <i class="feature-description">Build support for the GBM platform</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [egl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">gles1 - <i class="feature-description">Build support for OpenGL ES 1</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [softpipe]</div>
+                                <div class="feature-dep-platform">platform: windows</div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/opengl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">opengl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">gles2 - <i class="feature-description">Build support for OpenGL ES 2 and 3</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [softpipe]</div>
+                                <div class="feature-dep-platform">platform: windows</div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                            <a href="/en/package/opengl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">opengl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">honeykrisp - <i class="feature-description">Build the honeykrisp Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">iris - <i class="feature-description">Build the iris gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc, opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">kosmickrisp - <i class="feature-description">Build the kosmickrisp Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">lavapipe - <i class="feature-description">Build the lavapipe Vulkan driver</i></div>
                         </div>
                         <div class="section-two">
                             <div class="dependency-title">Dependencies</div>
@@ -285,10 +484,26 @@
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">glslang</div>
                                 <div class="feature-dep-feature">features: [tools]</div>
-                                <div class="feature-dep-platform">platform: linux | android</div>
+                                <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default"></div>
                             </div>
                             </a>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [llvm]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">llvm - <i class="feature-description">Build with LLVM</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
                             <a href="/en/package/llvm.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">llvm</div>
@@ -316,16 +531,317 @@
                             <a href="/en/package/llvm.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">llvm</div>
-                                <div class="feature-dep-feature">features: [libclc]</div>
-                                <div class="feature-dep-platform">platform: !windows</div>
+                                <div class="feature-dep-feature">features: [target-x86]</div>
+                                <div class="feature-dep-platform">platform: x64 | x86</div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
                             </a>
                             <a href="/en/package/llvm.html">
                             <div class="feature-dep-card">
                                 <div class="feature-dep-name">llvm</div>
-                                <div class="feature-dep-feature">features: [target-x86]</div>
-                                <div class="feature-dep-platform">platform: x64 | x86</div>
+                                <div class="feature-dep-feature">features: [target-loongarch, target-mips, target-powerpc, target-riscv, target-systemz]</div>
+                                <div class="feature-dep-platform">platform: !(x86 | x64 | arm)</div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">llvmpipe - <i class="feature-description">Build the llvmpipe gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [llvm, opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">nouveau - <i class="feature-description">Build the nouveau gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">opengl - <i class="feature-description">Build support for OpenGL</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/opengl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">opengl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">panfrost - <i class="feature-description">Build the panfrost gallium driver </i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc, opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">panvk - <i class="feature-description">Build the panvk Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [clc]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">radeonsi - <i class="feature-description">Build the radeonsi gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">radv - <i class="feature-description">Build the radv Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/glslang.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">glslang</div>
+                                <div class="feature-dep-feature">features: [tools]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">softpipe - <i class="feature-description">Build the softpipe gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">svga - <i class="feature-description">Build the svga gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">turnip - <i class="feature-description">Build the turnip Vulkan driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/glslang.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">glslang</div>
+                                <div class="feature-dep-feature">features: [tools]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">v3d - <i class="feature-description">Build the v3d gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">v3dv - <i class="feature-description">Build the v3dv Vulkan driver</i></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">virgl - <i class="feature-description">Build the virgl gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">wayland - <i class="feature-description">Build support for the Wayland platform</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/wayland.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">wayland</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/wayland-protocols.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">wayland-protocols</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">x11 - <i class="feature-description">Build support for the X11 platform</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/libx11.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libx11</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxcb.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxcb</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxext.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxext</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxrandr.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxrandr</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libxxf86vm.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libxxf86vm</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/xcb-keysyms.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">xcb-keysyms</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/xproto.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">xproto</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">zink - <i class="feature-description">Build the zink gallium driver</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/mesa.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">mesa</div>
+                                <div class="feature-dep-feature">features: [opengl]</div>
+                                <div class="feature-dep-platform"></div>
                                 <div class="feature-dep-no-default">default features: disabled</div>
                             </div>
                             </a>
@@ -336,6 +852,8 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">26.3.2#0</li>
+                    <li class="badge badge-primary">26.3.1#1</li>
                     <li class="badge badge-primary">26.3.1#0</li>
                     <li class="badge badge-primary">26.3.0#1</li>
                     <li class="badge badge-primary">26.3.0#0</li>
@@ -373,11 +891,14 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/22375ff854079e54bef8a72c25382c18ca126e36/ports/mesa/001-warnings-not-errors.patch" target="_blank">001-warnings-not-errors.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/22375ff854079e54bef8a72c25382c18ca126e36/ports/mesa/001-windows-gles-dispatch.patch" target="_blank">001-windows-gles-dispatch.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/22375ff854079e54bef8a72c25382c18ca126e36/ports/mesa/lavapipe-usage" target="_blank">lavapipe-usage</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/22375ff854079e54bef8a72c25382c18ca126e36/ports/mesa/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/22375ff854079e54bef8a72c25382c18ca126e36/ports/mesa/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/001-warnings-not-errors.patch" target="_blank">001-warnings-not-errors.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/001-windows-gles-dispatch.patch" target="_blank">001-windows-gles-dispatch.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/002-clang-resource-dir.patch" target="_blank">002-clang-resource-dir.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/003-spirv-llvm-translator-cmake.patch" target="_blank">003-spirv-llvm-translator-cmake.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/kosmickrisp-usage" target="_blank">kosmickrisp-usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/lavapipe-usage" target="_blank">lavapipe-usage</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/646d19f53fe177ba92ed0d4364fe88209dc15b82/ports/mesa/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -385,11 +906,11 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> MIT AND BSL-1.0 AND SGI-B-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-11-20</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-10</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
-            <div><pre class="support-arch">!(windows & arm) & !staticcrt & !uwp</pre></div>
+            <div><pre class="support-arch">(windows | linux | osx) & !(windows & arm) & !staticcrt & !uwp</pre></div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Documentation</h2>
                 <div>
