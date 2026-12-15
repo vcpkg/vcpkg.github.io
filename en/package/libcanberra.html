@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     libcanberra
-                    <span class="package-version">0.30#4</span>
+                    <span class="package-version">0.30#5</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -139,6 +139,14 @@
                     <a href="gettext.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">gettext<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="libltdl.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">libltdl<i class="dep-version-min"></i></div>
                             <div class="dep-no-default-feat"></div>
                             <div class="dep-platform"></div>
                             <div class="dep-host"></div>
@@ -269,12 +277,24 @@
                         <div class="section-one">
                             <div class="feature-name">pulse - <i class="feature-description">Enable optional PulseAudio support</i></div>
                         </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/pulseaudio.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">pulseaudio</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">0.30#5</li>
                     <li class="badge badge-primary">0.30#4</li>
                     <li class="badge badge-primary">0.30#3</li>
                     <li class="badge badge-primary">0.30#2</li>
@@ -285,13 +305,13 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/03_onlyshowin_unity.patch" target="_blank">03_onlyshowin_unity.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/gtk_dont_assume_x11.patch" target="_blank">gtk_dont_assume_x11.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/lc-messages.patch" target="_blank">lc-messages.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/ltdl.patch" target="_blank">ltdl.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/undefined_reference.diff" target="_blank">undefined_reference.diff</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/e79c0d2b5d72eb3063cf32a1f7de1a9cf19930f3/ports/libcanberra/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/03_onlyshowin_unity.patch" target="_blank">03_onlyshowin_unity.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/gtk_dont_assume_x11.patch" target="_blank">gtk_dont_assume_x11.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/lc-messages.patch" target="_blank">lc-messages.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/ltdl.patch" target="_blank">ltdl.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/undefined_reference.diff" target="_blank">undefined_reference.diff</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/ddc32e25ccca02937f6014d7c1c408fa38ad177d/ports/libcanberra/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -299,11 +319,11 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> LGPL-2.1-or-later</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2022-11-08</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-11</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
-            <div><pre class="support-arch">!windows | mingw</pre></div>
+            <div><pre class="support-arch">(!windows | mingw) & !android</pre></div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Documentation</h2>
                 <div>

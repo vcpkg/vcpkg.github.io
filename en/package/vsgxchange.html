@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     vsgxchange
-                    <span class="package-version">1.1.13</span>
+                    <span class="package-version">1.1.15</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -136,6 +136,14 @@
             <div id="dependencies-content" class="tab-content active">
                 <h2 class="active-header">Dependencies</h2>
                 <div class="card-container">
+                    <a href="stb.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">stb<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
                     <a href="vcpkg-cmake.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">vcpkg-cmake<i class="dep-version-min"></i></div>
@@ -154,7 +162,7 @@
                     </a>
                     <a href="vsg.html" class="dependency-card">
                         <div class="section-one">
-                            <div class="dep-name">vsg<i class="dep-version-min"></i></div>
+                            <div class="dep-name">vsg<i class="dep-version-min"> >= 1.1.18</i></div>
                             <div class="dep-no-default-feat"></div>
                             <div class="dep-platform"></div>
                             <div class="dep-host"></div>
@@ -257,6 +265,22 @@
                     </div>
                     <div class="feature-card">
                         <div class="section-one">
+                            <div class="feature-name">meshoptimizer - <i class="feature-description">Enable mesh optimization with meshoptimizer</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/meshoptimizer.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">meshoptimizer</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="section-one">
                             <div class="feature-name">openexr - <i class="feature-description">Enable support for reading EXR files as vsg::Data</i></div>
                         </div>
                         <div class="section-two">
@@ -276,6 +300,7 @@
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">1.1.15#0</li>
                     <li class="badge badge-primary">1.1.13#0</li>
                     <li class="badge badge-primary">1.1.11#0</li>
                     <li class="badge badge-primary">1.1.9#1</li>
@@ -291,8 +316,10 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/758bb068e8fa1d209de54dac59b7eaafd2c9e1b2/ports/vsgxchange/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/758bb068e8fa1d209de54dac59b7eaafd2c9e1b2/ports/vsgxchange/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/da8a7c7257170dba02802f35b7174d5b79aac41c/ports/vsgxchange/find-meshoptimizer.patch" target="_blank">find-meshoptimizer.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/da8a7c7257170dba02802f35b7174d5b79aac41c/ports/vsgxchange/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/da8a7c7257170dba02802f35b7174d5b79aac41c/ports/vsgxchange/unbundle-stb-and-isolate-symbols.patch" target="_blank">unbundle-stb-and-isolate-symbols.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/da8a7c7257170dba02802f35b7174d5b79aac41c/ports/vsgxchange/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
@@ -300,7 +327,7 @@
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
                 <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> MIT</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-05-15</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-10</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
