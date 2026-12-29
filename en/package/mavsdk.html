@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" class="js">
 <head>
-  <title>vcpkg package - crossguid</title>
+  <title>vcpkg package - mavsdk</title>
   <meta name="description" content="Explore vcpkg libraries to install">
   <meta name="keywords"
     content="vcpkg, packages, libraries, C, C++, cpp, Microsoft, library, package manager, library manager">
@@ -106,12 +106,12 @@
         <div class="package-name-header">
             <div class="name-version-container">
                 <h1 class="package-name">
-                    crossguid
-                    <span class="package-version">2021-10-22#3</span>
+                    mavsdk
+                    <span class="package-version">4.7.0</span>
                 </h1>
             </div>
             <div class="package-description">
-                CrossGuid is a minimal, cross platform, C++ GUID library.
+                C++ library with a high-level API to drones, cameras and ground systems that speak MAVLink.
             </div>
         </div>
     <div class="flex-wrapper">
@@ -136,11 +136,67 @@
             <div id="dependencies-content" class="tab-content active">
                 <h2 class="active-header">Dependencies</h2>
                 <div class="card-container">
-                    <a href="libuuid.html" class="dependency-card">
+                    <a href="asio.html" class="dependency-card">
                         <div class="section-one">
-                            <div class="dep-name">libuuid<i class="dep-version-min"></i></div>
+                            <div class="dep-name">asio<i class="dep-version-min"></i></div>
                             <div class="dep-no-default-feat"></div>
-                            <div class="dep-platform">platform: !windows &amp; !osx &amp; !android</div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="fmt.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">fmt<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="liblzma.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">liblzma<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="libmavlike.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">libmavlike<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="mavlink.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">mavlink<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="mavlink-libevents.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">mavlink-libevents<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="nlohmann-json.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">nlohmann-json<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="tinyxml2.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">tinyxml2<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
                             <div class="dep-host"></div>
                         </div>
                     </a>
@@ -171,36 +227,49 @@
             <div id="features-content" class="tab-content">
                 <h2 class="active-header">Features</h2>
                 <div class="card-container">
-                    <div class="no-features">No Features</div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">curl - <i class="feature-description">Download component metadata and camera definitions over HTTP.</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/curl.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">curl</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
-                    <li class="badge badge-primary">2021-10-22#3</li>
-                    <li class="badge badge-primary">2021-10-22#2</li>
-                    <li class="badge badge-primary">2021-10-22#1</li>
-                    <li class="badge badge-primary">2021-10-22#0</li>
-                    <li class="badge badge-primary">0.2.2-2018-06-16#2</li>
-                    <li class="badge badge-primary">0.2.2-2018-06-16-1#0</li>
-                    <li class="badge badge-primary">0.2.2-2018-06-16#0</li>
+                    <li class="badge badge-primary">4.7.0#0</li>
+                    <li class="badge badge-primary">4.6.0#0</li>
+                    <li class="badge badge-primary">4.5.0#0</li>
+                    <li class="badge badge-primary">4.4.0#0</li>
                 </ul>
             </div>
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/6d6f3164e60d62325fc667bb68ac89568857b6d7/ports/crossguid/missing-include-cstdint.patch" target="_blank">missing-include-cstdint.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/6d6f3164e60d62325fc667bb68ac89568857b6d7/ports/crossguid/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/6d6f3164e60d62325fc667bb68ac89568857b6d7/ports/crossguid/vcpkg.json" target="_blank">vcpkg.json</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/6d6f3164e60d62325fc667bb68ac89568857b6d7/ports/crossguid/warnings.patch" target="_blank">warnings.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/91e7db10f2a980b04cfdc12e53191b405381da9b/ports/mavsdk/no-mavlink-headers-copy.patch" target="_blank">no-mavlink-headers-copy.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/91e7db10f2a980b04cfdc12e53191b405381da9b/ports/mavsdk/pkgconfig-static-libs.patch" target="_blank">pkgconfig-static-libs.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/91e7db10f2a980b04cfdc12e53191b405381da9b/ports/mavsdk/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/91e7db10f2a980b04cfdc12e53191b405381da9b/ports/mavsdk/remove-picosha2.patch" target="_blank">remove-picosha2.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/91e7db10f2a980b04cfdc12e53191b405381da9b/ports/mavsdk/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> null</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2023-06-07</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> BSD-3-Clause AND Zlib</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-29</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
@@ -216,15 +285,15 @@
                 <h2 class="sidebar-header">Homepage</h2>
                 <div>
                     <img class="sidebar-logo" src="/assets/package-pages/house-solid.svg" alt="Homepage:">
-                    Unavailable
+                    <a href="https://mavsdk.mavlink.io/">https://mavsdk.mavlink.io/</a>
                 </div>
             </div>
             <div class="sidebar-section">
                 <h2 class="sidebar-header">Install</h2>
                 <div class="sidebar-description">In classic mode, run the following vcpkg command:</div>
-                <pre> vcpkg install crossguid</pre>
+                <pre> vcpkg install mavsdk</pre>
                 <div class="sidebar-description">In manifest mode, run the following vcpkg command in your project directory:</div>
-                <pre> vcpkg add port crossguid</pre>
+                <pre> vcpkg add port mavsdk</pre>
             </div>
         </div>
     </div>

@@ -107,7 +107,7 @@
             <div class="name-version-container">
                 <h1 class="package-name">
                     libphonenumber
-                    <span class="package-version">9.0.37</span>
+                    <span class="package-version">9.0.46</span>
                 </h1>
             </div>
             <div class="package-description">
@@ -144,22 +144,6 @@
                             <div class="dep-host"></div>
                         </div>
                     </a>
-                    <a href="boost-date-time.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">boost-date-time<i class="dep-version-min"></i></div>
-                            <div class="dep-no-default-feat"></div>
-                            <div class="dep-platform"></div>
-                            <div class="dep-host"></div>
-                        </div>
-                    </a>
-                    <a href="boost-system.html" class="dependency-card">
-                        <div class="section-one">
-                            <div class="dep-name">boost-system<i class="dep-version-min"></i></div>
-                            <div class="dep-no-default-feat"></div>
-                            <div class="dep-platform"></div>
-                            <div class="dep-host"></div>
-                        </div>
-                    </a>
                     <a href="boost-thread.html" class="dependency-card">
                         <div class="section-one">
                             <div class="dep-name">boost-thread<i class="dep-version-min"></i></div>
@@ -182,6 +166,14 @@
                             <div class="dep-no-default-feat"></div>
                             <div class="dep-platform"></div>
                             <div class="dep-host"></div>
+                        </div>
+                    </a>
+                    <a href="protobuf.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">protobuf<i class="dep-version-min"></i></div>
+                            <div class="dep-no-default-feat"></div>
+                            <div class="dep-platform"></div>
+                            <div class="dep-host">host: <img class="dep-card-logo" src="/assets/package-pages/check-solid.svg" alt="check-mark"></div>
                         </div>
                     </a>
                     <a href="re2.html" class="dependency-card">
@@ -213,18 +205,52 @@
             <div id="used-by-content" class="tab-content">
                 <h2 class="active-header">Used By</h2>
                 <div class="card-container">
-                    <div class="dependency-card">Not used by any other package</div>
+                    <a href="libphonenumber.html" class="dependency-card">
+                        <div class="section-one">
+                            <div class="dep-name">libphonenumber</div>
+                            <div class="dep-features">
+                                <div class="dep-features-title">Features</div>
+                                <div class="dep-features-preview">
+                                geocoder
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                 </div>
             </div>
             <div id="features-content" class="tab-content">
                 <h2 class="active-header">Features</h2>
                 <div class="card-container">
-                    <div class="no-features">No Features</div>
+                    <div class="feature-card">
+                        <div class="section-one">
+                            <div class="feature-name">geocoder - <i class="feature-description">Offline geocoder that gives the location of a phone number</i></div>
+                        </div>
+                        <div class="section-two">
+                            <div class="dependency-title">Dependencies</div>
+                            <a href="/en/package/dirent.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">dirent</div>
+                                <div class="feature-dep-feature"></div>
+                                <div class="feature-dep-platform">platform: windows &amp; !mingw</div>
+                                <div class="feature-dep-no-default"></div>
+                            </div>
+                            </a>
+                            <a href="/en/package/libphonenumber.html">
+                            <div class="feature-dep-card">
+                                <div class="feature-dep-name">libphonenumber</div>
+                                <div class="feature-dep-feature">features: [geocoder]</div>
+                                <div class="feature-dep-platform"></div>
+                                <div class="feature-dep-no-default">default features: disabled</div>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div id="versions-content" class="tab-content">
                 <h2 class="active-header">Available Versions</h2>
                 <ul class="version-badges">
+                    <li class="badge badge-primary">9.0.46#0</li>
                     <li class="badge badge-primary">9.0.37#0</li>
                     <li class="badge badge-primary">9.0.36#0</li>
                     <li class="badge badge-primary">9.0.33#0</li>
@@ -275,23 +301,23 @@
             <div id="port-content" class="tab-content">
                 <h2 class="active-header">Port Content</h2>
                 <ul>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/disable-werror.patch" target="_blank">disable-werror.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/enable-cpp17.patch" target="_blank">enable-cpp17.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/fix-find-protobuf.patch" target="_blank">fix-find-protobuf.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/fix-icui18n-lib-name.patch" target="_blank">fix-icui18n-lib-name.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/fix-re2-identifiers.patch" target="_blank">fix-re2-identifiers.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/portfile.cmake" target="_blank">portfile.cmake</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/re2-2023-07-01-compat.patch" target="_blank">re2-2023-07-01-compat.patch</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/usage" target="_blank">usage</a></li>
-                    <li><a href="https://github.com/microsoft/vcpkg/blob/60f1f9edbe9d0aafa7c26b77dc5a5fc2997052ab/ports/libphonenumber/vcpkg.json" target="_blank">vcpkg.json</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/disable-werror.patch" target="_blank">disable-werror.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/enable-cpp17.patch" target="_blank">enable-cpp17.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/fix-cmake-dependencies.patch" target="_blank">fix-cmake-dependencies.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/fix-geocoder-build.patch" target="_blank">fix-geocoder-build.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/fix-public-header-config.patch" target="_blank">fix-public-header-config.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/fix-re2-identifiers.patch" target="_blank">fix-re2-identifiers.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/fix-unsigned-char-ctype.patch" target="_blank">fix-unsigned-char-ctype.patch</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/portfile.cmake" target="_blank">portfile.cmake</a></li>
+                    <li><a href="https://github.com/microsoft/vcpkg/blob/4be955dbcd441c3c2725ddc66f6bbc897988ca97/ports/libphonenumber/vcpkg.json" target="_blank">vcpkg.json</a></li>
                   </ul>
             </div>
         </div>
         <div class="sidebar-container">
             <h2 class="sidebar-header">Metadata</h2>
             <div class="sidebar-section">
-                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> Apache-2.0</div>
-                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-08-17</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/scale-balanced-solid.svg" alt="License:"> Apache-2.0 AND BSD-3-Clause AND dtoa</div>
+                <div><img class="sidebar-logo" src="/assets/package-pages/wrench-solid.svg" alt="Last Updated:">2026-12-22</div>
             </div>
             <h2 class="sidebar-header">Supports</h2>
             <div class="sidebar-description">This package supports the following triplets:</div>
